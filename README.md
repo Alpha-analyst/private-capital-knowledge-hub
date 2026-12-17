@@ -2,7 +2,7 @@
 
 An AI-ready intellectual capital library for a private capital consulting team: 33 public private-markets reports, tagged on a six-field taxonomy, with one-page briefs for the 12 anchor reports, a question-answering assistant that cites the report and section for every answer (and says "I don't know" when the library can't answer), a coverage-gap view, and a tool that suggests tags and a file name for a new document.
 
-**Live app:** _added after the first GitHub Pages deploy_ · **Index:** [`index/library_index.xlsx`](index/library_index.xlsx) · **Briefs:** [`briefs/`](briefs) · **Taxonomy guide:** [`taxonomy/taxonomy.md`](taxonomy/taxonomy.md)
+**Live app:** [alpha-analyst.github.io/private-capital-knowledge-hub](https://alpha-analyst.github.io/private-capital-knowledge-hub/) · **Index:** [`index/library_index.xlsx`](index/library_index.xlsx) · **Briefs:** [`briefs/`](briefs) · **Taxonomy guide:** [`taxonomy/taxonomy.md`](taxonomy/taxonomy.md)
 
 ![Ask the library](docs/screenshots/ask.png)
 

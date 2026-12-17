@@ -1,0 +1,186 @@
+# One entry per anchor report. Figures are quoted from the page named in `url`,
+# read on `checked_on`. `where` is the section or exhibit on that page.
+PC001:
+  slug: global-private-equity-report-2026
+  authors: Hugh MacArthur, Rebecca Burack, Graham Rose, Alexander Schmitz, Kiki Yang, Sebastien Lamy
+  takeaway: >-
+    2025 was a recovery year for buyouts in value but not in breadth. Deal and exit value jumped on a handful of
+    megadeals, while deal counts, fundraising and distributions stayed weak, so 2026 rewards managers who can
+    create value at high entry prices and high rates.
+  points:
+    - {text: "Global buyout investment rose 44% to $904 billion in 2025.", where: "Investments"}
+    - {text: "The number of buyout deals fell 6% to 3,018 transactions in 2025.", where: "Investments"}
+    - {text: "Global buyout-backed exit value rose 47% to $717 billion in 2025, while exit count fell 2% to 1,570.", where: "Exits"}
+    - {text: "Buyout fundraising, the largest category, fell 16% to $395 billion in 2025.", where: "Fund-raising"}
+    - {text: "Distributions as a share of NAV stayed at about 14%, a level last seen in 2008-09.", where: "Returns"}
+  so_what:
+    - "Headline growth hides narrow activity: when a client cites 'record deal value', check the deal count."
+    - "Liquidity is the pressure point: expect LP questions on DPI, secondaries and continuation vehicles."
+    - "Pair with McKinsey PC006 for a second view of the same year; the two differ on scope (buyout only vs all PE)."
+PC003:
+  slug: india-private-equity-report-2026
+  authors: Aditya Shukla, Sriwatsan Krishnan, Prabhav Kashyap Addepalli, Prateek Manudhanya, Alekhya Audi
+  takeaway: >-
+    India moved into a more disciplined phase in 2025: total PE-VC investment fell as large-cap deals slowed, but
+    more, smaller deals were done and exits held up, so the story is selectivity rather than retreat.
+  points:
+    - {text: "India PE-VC investment fell about 17% to roughly $36 billion in 2025.", where: "Executive summary"}
+    - {text: "India deal volume rose about 10% in 2025 while average deal size fell about 25%.", where: "Executive summary"}
+    - {text: "India exits rose a modest 3% to about $34 billion in 2025, with public markets still the largest exit route.", where: "Executive summary"}
+    - {text: "Consumer/retail and manufacturing/industrial deals gained momentum in India, while IT/ITeS and healthcare slowed.", where: "Executive summary"}
+    - {text: "Bain and IVCA describe India fundraising as robust and the outlook as cautiously optimistic, without figures on the summary page.", where: "Executive summary"}
+  so_what:
+    - "For India mandates, lead with deal discipline and exit routes, not headline capital."
+    - "Sector rotation toward consumer and manufacturing is a good angle for proposals on Indian mid-market assets."
+    - "Monthly data from EY-IVCA (PC021) updates this annual view."
+PC006:
+  slug: gpmr-2026-private-equity
+  authors: McKinsey Private Capital Practice
+  takeaway: >-
+    2025 brought a strong rebound in buyouts, exits and IPOs, but longer holds, ageing dry powder and weak
+    distributions mean future returns must come from operations rather than multiple expansion and cheap leverage.
+  points:
+    - {text: "Closed-end private equity fundraising fell 17% to about $616 billion in 2025.", where: "Fundraisers, Exhibit 8"}
+    - {text: "Buyout and growth deals above $500 million rose 44% to $1.1 trillion in 2025.", where: "Entries, Exhibit 1"}
+    - {text: "The median buyout purchase multiple rose from 11.3x EBITDA in 2024 to 11.8x in 2025.", where: "More technical, demanding terrain, Exhibit 3"}
+    - {text: "Private equity exit value rose 41% to $1.3 trillion in 2025.", where: "Exits, Exhibit 5"}
+    - {text: "Top-quartile global buyout returns averaged 8% in 2025, against 18% for the S&P 500 and 22% for MSCI World.", where: "More technical, demanding terrain"}
+    - {text: "DPI was 6% in the 12 months to June 2025, against a 2015-19 average of 16%.", where: "Different equipment needed going forward"}
+    - {text: "52% of buyout-backed portfolio companies had been held for four years or longer in 2025.", where: "Exits"}
+  so_what:
+    - "The public-market gap (8% vs 18%) is the uncomfortable number LPs will raise; have the dispersion data (BCG PC016) ready."
+    - "Entry multiples rose while DPI fell: value-creation plans, not leverage, carry the case."
+    - "Use with the credit (PC007), infrastructure (PC008) and real estate (PC009) chapters for a full private-markets view."
+PC007:
+  slug: gpmr-2026-private-credit
+  authors: Hyder Kazimi, John Spivey, Warren Teichner
+  takeaway: >-
+    Private credit is turning from a simple leveraged-lending market into a broader set of strategies and vehicles;
+    growth slowed and spreads tightened in 2025, so managers are moving from fast deployment to careful underwriting.
+  points:
+    - {text: "US direct lending volume fell about 10% in 2025 and deal count fell about 16%.", where: "Dealmaking retrenches"}
+    - {text: "Global new-issue direct loan median spreads fell to 544 basis points at end-2025 from 596 at end-2024.", where: "Competition intensifies, Exhibit 2"}
+    - {text: "Closed-end private credit fundraising fell 16% to about $165 billion in 2025.", where: "Fundraisers, Exhibit 3"}
+    - {text: "Pooled net IRR for private credit was 8.5% in 2025, up from 7.0% in 2024.", where: "Performance held steady"}
+    - {text: "BDC redemptions averaged 4.5% of NAV in Q4 2025, based on Fitch Ratings analysis.", where: "Wealth channel and intermittent-liquidity vehicles"}
+  so_what:
+    - "Tighter spreads plus slower volume point to margin pressure for lenders: a theme for credit-manager strategy work."
+    - "Wealth-channel redemptions are a live risk for semi-liquid vehicles."
+PC008:
+  slug: gpmr-2026-infrastructure
+  authors: McKinsey Private Capital Practice and Infrastructure Special Initiative
+  takeaway: >-
+    Private capital is filling a widening infrastructure gap: fundraising and deployment hit records in 2025, but
+    longer holds and the lowest DPI on record mean managers must create value operationally.
+  points:
+    - {text: "Global infrastructure needs total about $106 trillion of cumulative investment through 2040.", where: "The world's $106 trillion infrastructure need"}
+    - {text: "Closed-end infrastructure fundraising reached nearly $200 billion in 2025, above the previous high of $180 billion in 2022.", where: "2025: The surge of private capital"}
+    - {text: "51% of about 300 surveyed LPs plan to raise infrastructure allocations over three years, ahead of buyout (35%) and real estate (30%).", where: "LPs increase allocations"}
+    - {text: "Infrastructure dry powder fell to 23% of AUM by mid-2025, nearly half the prior decade's highs.", where: "Dry powder moderates"}
+    - {text: "Five-year infrastructure DPI fell to about 13%, from a median of about 40% in the mid-2010s.", where: "Capital investment for the long term, Exhibit 9"}
+  so_what:
+    - "Infrastructure is the asset class LPs most want more of: useful for fundraising strategy work."
+    - "The DPI drop matters for core infrastructure, which was sold to LPs on steady cash yield."
+PC009:
+  slug: gpmr-2026-real-estate
+  authors: McKinsey Real Estate Practice
+  takeaway: >-
+    Real estate is not returning to its old normal: returns that came from falling cap rates now depend on asset
+    selection, capital structure and scale, with activity recovering in pockets such as data centres.
+  points:
+    - {text: "Global real estate deal value rose about 12% to $873 billion in 2025, with transaction count broadly flat.", where: "A look at 2025, Exhibit 1"}
+    - {text: "Data centre deal volumes rose 37% in 2025.", where: "A look at 2025, Exhibit 1"}
+    - {text: "Closed-end real estate fundraising rose about 16% to $146 billion in 2025, still about 50% below pre-pandemic peaks.", where: "A look at 2025, Exhibit 2"}
+    - {text: "Asset selection explained about 70% of real estate performance differences in 2025.", where: "Investment: Shifting from market selection to asset selection"}
+    - {text: "Agentic AI could create $430 billion to $550 billion of value a year across real estate, construction and development.", where: "AI: Accelerating from pilot to production"}
+  so_what:
+    - "Data centres link real estate, infrastructure and AI themes: tag across all three when capturing deal decks."
+    - "The asset-selection finding supports operating-partner and underwriting propositions."
+PC010:
+  slug: private-capital-push-for-bigger-mna
+  authors: Kamil Kaczmarski, Adam Khadra
+  takeaway: >-
+    Scale and multi-strategy breadth increasingly decide which managers win capital, so private markets are
+    consolidating and M&A between managers is becoming the quickest way to build a broad platform.
+  points:
+    - {text: "Managers with more than $10 billion of AUM have steadily gained share of global fundraising over two decades.", where: "Key takeaways; Private market consolidation is reshaping the competitive landscape"}
+    - {text: "Oliver Wyman expects private-market AUM to grow about 12% a year over five years, against about 8% for liquid asset classes.", where: "Key takeaways"}
+    - {text: "Oliver Wyman counts an active product as a strategy that raised more than $100 million in the past five years.", where: "Exhibit 1"}
+    - {text: "Oliver Wyman argues manager M&A drives revenue growth, margin expansion and multiple expansion, without giving figures.", where: "Key takeaways"}
+  so_what:
+    - "Core Oliver Wyman point of view for GP-strategy work: know it before any interview or client meeting."
+    - "Exhibit values are images, so capture them by hand when the PDF is filed."
+PC016:
+  slug: pe-advantage-shifting-not-shrinking
+  authors: Mark Harris, Ihab Khalil, Nolan Harte, Johannes Glugla, Christy Carter, Andrew Claerhout
+  takeaway: >-
+    Private equity keeps a structural edge, but with rate and multiple tailwinds fading, operating skill becomes
+    visible and measurable, so LPs can back repeatable operators and GPs must prove their value creation.
+  points:
+    - {text: "For 2013-2018 vintages, top-quartile managers had about 45% odds of repeating top-quartile performance and about 80% odds of staying in the top half.", where: "Why PE still merits a central role in portfolio construction"}
+    - {text: "From 2003 to 2022, top-quartile funds beat bottom-quartile funds by about 13 points of annual IRR (20.7% vs 7.5%).", where: "Why PE still merits a central role in portfolio construction"}
+    - {text: "Skipping the three worst vintages of the past 20 years would have added only 0.8 percentage points of return versus steady investing.", where: "Steady PE allocation preserves diversification and returns potential"}
+    - {text: "Every extra $10 million of EBITDA can add about $100 million to $120 million of equity value at exit.", where: "PE-backed firms may be positioned to capitalize on AI faster"}
+    - {text: "Specialised funds deliver returns about 200 basis points higher than generalist funds.", where: "What investors and managers should do now"}
+  so_what:
+    - "Persistence data answers the 'why not just buy the index' question in LP conversations."
+    - "The specialist premium supports sector-focused fund strategies."
+PC021:
+  slug: ey-ivca-pe-vc-roundup-october-2026
+  authors: EY India with IVCA
+  takeaway: >-
+    Indian PE/VC investment jumped in October 2026 on a few large deals, but exits fell to their weakest month since
+    July 2022, so headline investment overstates broad market health.
+  points:
+    - {text: "India PE/VC investment reached $8.7 billion across 123 deals in October 2026.", where: "Investments"}
+    - {text: "Large deals made up 84% of India's October 2026 PE/VC investment, and buyouts totalled $6.0 billion.", where: "Investments"}
+    - {text: "India exits were $544 million across 21 deals in October 2026, the weakest month since July 2022.", where: "Exits"}
+    - {text: "India fundraising was $1.9 billion across nine funds in October 2026.", where: "Fundraise"}
+  so_what:
+    - "Monthly data is lumpy: one or two deals swing the total, so quote trailing averages in client material."
+    - "Use to refresh the annual Bain-IVCA view (PC003)."
+PC022:
+  slug: pwc-pe-mna-outlook-2026
+  authors: Eric Janson
+  takeaway: >-
+    PE dealmaking is recovering through fewer, larger, higher-conviction deals while the backlog of unsold companies
+    grows, and AI now shapes both what sponsors buy and how they run deals.
+  points:
+    - {text: "Global private equity deal value reached almost $2 trillion in 2025, up from about $1.6 trillion in 2024.", where: "Fewer but larger M&A transactions define the next phase"}
+    - {text: "The number of private equity deals fell to about 34,300 in 2025 from about 36,500.", where: "Fewer but larger M&A transactions define the next phase"}
+    - {text: "The global inventory of PE-backed companies rose to about 32,500 from 29,400 a year earlier.", where: "Secondary markets are easing exit pressure, but not eliminating it"}
+    - {text: "Institutional fundraising commitments fell 3.8% from $724 billion in 2024 to just under $700 billion in 2025.", where: "In fundraising, size matters"}
+    - {text: "PwC estimates $5 trillion to $8 trillion of AI-related capex will be needed by 2030.", where: "AI comes to the fore"}
+  so_what:
+    - "PwC's deal value (almost $2tn) is wider in scope than Bain's buyout figure ($904bn): always say which definition you quote."
+    - "The 32,500-company backlog is a ready number for exit and secondaries discussions."
+PC025:
+  slug: kpmg-pulse-of-pe-q3-2026
+  authors: KPMG US
+  takeaway: >-
+    PE activity to Q3 2026 is selective but strong, concentrated in AI infrastructure, energy and industrial supply
+    chains, while weak exits and the lowest US fundraising since 2020 make liquidity the central problem.
+  points:
+    - {text: "US private equity deal value was $793.4 billion across 6,223 deals by Q3 2026.", where: "U.S. insights"}
+    - {text: "Global private equity investment reached $1.5 trillion across 14,650 deals by the end of Q3 2026.", where: "Global insights"}
+    - {text: "US private equity exits totalled $399.4 billion across 842 transactions by Q3 2026.", where: "Exit environment remains challenging and highly selective"}
+    - {text: "US private equity fundraising was $221.4 billion across 350 funds, the lowest level since 2020.", where: "PE fundraising at lowest level since 2020"}
+    - {text: "US funds above $1 billion raised $185.1 billion across 54 vehicles, most of the total.", where: "PE fundraising at lowest level since 2020"}
+  so_what:
+    - "Megafunds took over 80% of US fundraising: evidence for the GP-consolidation theme (PC010)."
+    - "Year-to-date figures: check the period before comparing with full-year reports."
+PC028:
+  slug: lazard-interim-2026-secondary-market
+  authors: Lazard Financial Advisory
+  takeaway: >-
+    Secondaries set another first-half record in 2026 as GPs and LPs used them for liquidity; Lazard expects $275bn
+    for the year, with buyers underwriting software assets more strictly and continuation vehicles spreading beyond technology.
+  points:
+    - {text: "Secondary market volume was about $124 billion in H1 2026, up about 28% and a first-half record.", where: "Introduction"}
+    - {text: "GP-led secondaries were $61 billion and LP-led transactions $63 billion in H1 2026.", where: "Introduction"}
+    - {text: "Lazard forecasts $275 billion of secondary volume for full-year 2026.", where: "Introduction"}
+    - {text: "$77 billion is earmarked for GP-led deals in H2 2026, more than the whole first-half GP-led market.", where: "Introduction"}
+    - {text: "Continuation vehicle issuance is spreading beyond technology into healthcare, industrials and services.", where: "Our key findings"}
+  so_what:
+    - "Secondaries are now a main liquidity route, not a niche: relevant to every LP and GP liquidity question."
+    - "Secondary buyers are underwriting software assets more strictly: flag for tech-heavy portfolios."

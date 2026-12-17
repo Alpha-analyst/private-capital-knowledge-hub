@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+# copyrighted reports stay on your machine
+library/*
+!library/README.md

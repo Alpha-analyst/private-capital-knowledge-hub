@@ -1,0 +1,4170 @@
+{
+ "generated": "2026-12-17",
+ "index": [
+  {
+   "id": "PC001",
+   "title": "Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)",
+   "publisher": "Bain & Company",
+   "pub_code": "BAIN",
+   "published": "2026-02-22",
+   "url": "https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/",
+   "status": "brief",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment;Exits & liquidity;Fundraising;Returns & performance",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Annual report",
+   "themes": "Liquidity & DPI;GP consolidation",
+   "takeaway": "Buyout deal value rose 44% to $904bn in 2025, carried by megadeals, while fundraising fell 16% and distributions stayed at 14% of NAV.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-02_BAIN_BO_GLB_global-private-equity-report-2026"
+  },
+  {
+   "id": "PC002",
+   "title": "Private Equity Midyear Report 2026",
+   "publisher": "Bain & Company",
+   "pub_code": "BAIN",
+   "published": "2026-07-01",
+   "url": "https://www.bain.com/insights/private-equity-midyear-report-2026",
+   "status": "queue",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment;Exits & liquidity",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Data update",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search; not opened. Month estimated.",
+   "file_stem": "2026-07_BAIN_BO_GLB_private-equity-midyear-report-2026"
+  },
+  {
+   "id": "PC003",
+   "title": "India Private Equity Report 2026",
+   "publisher": "Bain & Company / IVCA",
+   "pub_code": "BAIN",
+   "published": "2026-05-14",
+   "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+   "status": "brief",
+   "asset_class": "Growth & VC",
+   "lifecycle": "Deals & deployment;Exits & liquidity;Fundraising",
+   "region": "India",
+   "sector": "Consumer & retail;Industrials",
+   "content_type": "Annual report",
+   "themes": "",
+   "takeaway": "India PE/VC investment fell about 17% to $36bn in 2025 as large deals slowed, but deal volume rose about 10% and exits held at about $34bn.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-05_BAIN_VC_IND_india-private-equity-report-2026"
+  },
+  {
+   "id": "PC004",
+   "title": "India Venture Capital Report 2026",
+   "publisher": "Bain & Company",
+   "pub_code": "BAIN",
+   "published": "2026-03-01",
+   "url": "https://www.bain.com/insights/india-venture-capital-report-2026/",
+   "status": "queue",
+   "asset_class": "Growth & VC",
+   "lifecycle": "Deals & deployment",
+   "region": "India",
+   "sector": "Technology",
+   "content_type": "Annual report",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search; not opened. Month estimated.",
+   "file_stem": "2026-03_BAIN_VC_IND_india-venture-capital-report-2026"
+  },
+  {
+   "id": "PC005",
+   "title": "Asia-Pacific Private Equity Report 2026 (press release)",
+   "publisher": "Bain & Company",
+   "pub_code": "BAIN",
+   "published": "2026-03-01",
+   "url": "https://www.bain.com/about/media-center/press-releases/2026/exit-rebound-and-positive-net-distributions-signal-optimism-in-asia-pacific-private-equity-market-in-2026/",
+   "status": "queue",
+   "asset_class": "Buyout",
+   "lifecycle": "Exits & liquidity",
+   "region": "Asia-Pacific",
+   "sector": "Cross-sector",
+   "content_type": "Annual report",
+   "themes": "Liquidity & DPI",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search; press release only. Month estimated.",
+   "file_stem": "2026-03_BAIN_BO_APAC_asia-pacific-private-equity-report-2026"
+  },
+  {
+   "id": "PC006",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "publisher": "McKinsey & Company",
+   "pub_code": "MCK",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "status": "brief",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment;Exits & liquidity;Fundraising;Returns & performance;Value creation",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Annual report",
+   "themes": "Liquidity & DPI;Rates & macro",
+   "takeaway": "2025 deal and exit value rebounded, but DPI was 6% against a 2015-19 average of 16% and top-quartile buyout returns trailed public markets.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-02_MCK_BO_GLB_gpmr-2026-private-equity"
+  },
+  {
+   "id": "PC007",
+   "title": "Private credit in 2025: A maturing industry navigates change (GPMR 2026)",
+   "publisher": "McKinsey & Company",
+   "pub_code": "MCK",
+   "published": "2026-06-09",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-credit",
+   "status": "brief",
+   "asset_class": "Private credit",
+   "lifecycle": "Fundraising;Deals & deployment;Returns & performance",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Annual report",
+   "themes": "Private wealth",
+   "takeaway": "Private credit is maturing: fundraising fell 16% to about $165bn and spreads tightened to 544bp, yet pooled net IRR rose to 8.5%.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-06_MCK_PCR_GLB_gpmr-2026-private-credit"
+  },
+  {
+   "id": "PC008",
+   "title": "Infrastructure: Investing to support global growth (GPMR 2026)",
+   "publisher": "McKinsey & Company",
+   "pub_code": "MCK",
+   "published": "2026-03-23",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/infrastructure",
+   "status": "brief",
+   "asset_class": "Infrastructure",
+   "lifecycle": "Fundraising;Exits & liquidity;Value creation",
+   "region": "Global",
+   "sector": "Energy & infrastructure",
+   "content_type": "Annual report",
+   "themes": "Liquidity & DPI",
+   "takeaway": "Infrastructure fundraising hit a record of nearly $200bn in 2025 and 51% of LPs plan to raise allocations, but five-year DPI fell to about 13%.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-03_MCK_INF_GLB_gpmr-2026-infrastructure"
+  },
+  {
+   "id": "PC009",
+   "title": "Real estate builds on new terrain (GPMR 2026)",
+   "publisher": "McKinsey & Company",
+   "pub_code": "MCK",
+   "published": "2026-03-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/real-estate",
+   "status": "brief",
+   "asset_class": "Real estate",
+   "lifecycle": "Deals & deployment;Fundraising;Value creation",
+   "region": "Global",
+   "sector": "Energy & infrastructure",
+   "content_type": "Annual report",
+   "themes": "AI",
+   "takeaway": "Real estate deal value rose about 12% to $873bn in 2025, led by data centres (+37%); returns now depend on asset selection, not falling cap rates.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-03_MCK_RE_GLB_gpmr-2026-real-estate"
+  },
+  {
+   "id": "PC010",
+   "title": "Private capital's push for bigger and better M&A deals",
+   "publisher": "Oliver Wyman",
+   "pub_code": "OW",
+   "published": "2026-06-07",
+   "url": "https://www.oliverwyman.com/en/insights/race-for-scale-in-private-markets/",
+   "status": "brief",
+   "asset_class": "Multi-asset",
+   "lifecycle": "GP strategy;Fundraising",
+   "region": "Global",
+   "sector": "Financial services",
+   "content_type": "Insight article",
+   "themes": "GP consolidation",
+   "takeaway": "Managers with more than $10bn AUM keep gaining fundraising share, so M&A between managers is becoming the fastest route to a multi-strategy platform.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-06_OW_MULTI_GLB_private-capital-push-for-bigger-mna"
+  },
+  {
+   "id": "PC011",
+   "title": "10 Trends Shaping Global Asset Management in 2026",
+   "publisher": "Oliver Wyman",
+   "pub_code": "OW",
+   "published": "2025-12-01",
+   "url": "https://oliverwyman.com/our-expertise/insights/2025/dec/10-asset-management-trends-to-know-in-2026.html",
+   "status": "queue",
+   "asset_class": "Multi-asset",
+   "lifecycle": "GP strategy",
+   "region": "Global",
+   "sector": "Financial services",
+   "content_type": "Outlook",
+   "themes": "Private wealth",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search; not opened.",
+   "file_stem": "2025-12_OW_MULTI_GLB_10-trends-shaping-global-asset-management"
+  },
+  {
+   "id": "PC012",
+   "title": "Wealth management trends 2026",
+   "publisher": "Oliver Wyman",
+   "pub_code": "OW",
+   "published": "2026-01-01",
+   "url": "https://www.oliverwyman.com/en/insights/wealth-management-trends-2026/",
+   "status": "queue",
+   "asset_class": "Multi-asset",
+   "lifecycle": "GP strategy",
+   "region": "Global",
+   "sector": "Financial services",
+   "content_type": "Outlook",
+   "themes": "Private wealth",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Linked from PC010; not opened. Month estimated.",
+   "file_stem": "2026-01_OW_MULTI_GLB_wealth-management-trends-2026"
+  },
+  {
+   "id": "PC013",
+   "title": "European M&A Outlook 2026: top 10 deal themes",
+   "publisher": "Oliver Wyman",
+   "pub_code": "OW",
+   "published": "2026-01-01",
+   "url": "https://www.oliverwyman.com/en/insights/top-10-big-deal-trends-that-will-shape-european-manda-in-2026/",
+   "status": "queue",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment",
+   "region": "Europe",
+   "sector": "Cross-sector",
+   "content_type": "Outlook",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Linked from PC010; not opened. Month estimated.",
+   "file_stem": "2026-01_OW_BO_EUR_european-m-a-outlook-2026-top"
+  },
+  {
+   "id": "PC014",
+   "title": "Europe M&A playbook for corporates and private equity",
+   "publisher": "Oliver Wyman",
+   "pub_code": "OW",
+   "published": "2026-01-01",
+   "url": "https://www.oliverwyman.com/en/insights/europe-m-a-playbook-for-corporates-private-equity/",
+   "status": "queue",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment;Value creation",
+   "region": "Europe",
+   "sector": "Cross-sector",
+   "content_type": "Insight article",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Linked from PC010; not opened. Month estimated.",
+   "file_stem": "2026-01_OW_BO_EUR_europe-m-a-playbook-for-corporates"
+  },
+  {
+   "id": "PC015",
+   "title": "Global Principal Investors Report 2026 (slideshow)",
+   "publisher": "BCG",
+   "pub_code": "BCG",
+   "published": "2026-05-01",
+   "url": "https://web-assets.bcg.com/6b/c9/2772d5304195af2677b1d05ba978/global-principal-investors-report-2026-slideshows-long-may-2026.pdf",
+   "status": "queue",
+   "asset_class": "Multi-asset",
+   "lifecycle": "Fundraising;GP strategy",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Annual report",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search (direct PDF); not opened.",
+   "file_stem": "2026-05_BCG_MULTI_GLB_global-principal-investors-report-2026-slideshow"
+  },
+  {
+   "id": "PC016",
+   "title": "Private Equity's Advantage Is Shifting, Not Shrinking",
+   "publisher": "BCG",
+   "pub_code": "BCG",
+   "published": "2026-01-14",
+   "url": "https://www.bcg.com/publications/2026/private-equitys-advantage-is-shifting-not-shrinking",
+   "status": "brief",
+   "asset_class": "Buyout",
+   "lifecycle": "Returns & performance;Value creation",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Insight article",
+   "themes": "AI;Rates & macro",
+   "takeaway": "As rate and multiple tailwinds fade, operating skill becomes measurable: top-quartile funds beat bottom-quartile by about 13 points of IRR and specialists by about 200bp.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-01_BCG_BO_GLB_pe-advantage-shifting-not-shrinking"
+  },
+  {
+   "id": "PC017",
+   "title": "Q2 2026 US PE Breakdown",
+   "publisher": "PitchBook",
+   "pub_code": "PB",
+   "published": "2026-07-15",
+   "url": "https://pitchbook.brightspotcdn.com/40/42/bbeb88094080abaea3d7c87530b8/q2-2026-us-pe-breakdown.pdf",
+   "status": "queue",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment;Exits & liquidity;Fundraising",
+   "region": "North America",
+   "sector": "Cross-sector",
+   "content_type": "Data update",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search (direct PDF); not opened. Day estimated.",
+   "file_stem": "2026-07_PB_BO_NAM_q2-2026-us-pe-breakdown"
+  },
+  {
+   "id": "PC018",
+   "title": "2025 Annual US PE Breakdown",
+   "publisher": "PitchBook",
+   "pub_code": "PB",
+   "published": "2026-01-15",
+   "url": "https://pitchbook.brightspotcdn.com/8c/8b/0621ec674566a564da64b1a53874/2025-annual-us-pe-breakdown.pdf",
+   "status": "queue",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment;Exits & liquidity;Fundraising",
+   "region": "North America",
+   "sector": "Cross-sector",
+   "content_type": "Annual report",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search (direct PDF); not opened. Day estimated.",
+   "file_stem": "2026-01_PB_BO_NAM_2025-annual-us-pe-breakdown"
+  },
+  {
+   "id": "PC019",
+   "title": "2026 US Private Equity Outlook: Midyear Update",
+   "publisher": "PitchBook",
+   "pub_code": "PB",
+   "published": "2026-06-15",
+   "url": "https://pitchbook.brightspotcdn.com/06/70/a545df004f5b95df202f0beb18f2/2026-us-private-equity-outlook-midyear-update.pdf",
+   "status": "queue",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment",
+   "region": "North America",
+   "sector": "Cross-sector",
+   "content_type": "Outlook",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search (direct PDF); not opened. Day estimated.",
+   "file_stem": "2026-06_PB_BO_NAM_2026-us-private-equity-outlook-midyear"
+  },
+  {
+   "id": "PC020",
+   "title": "Private Equity Pulse (quarterly)",
+   "publisher": "EY",
+   "pub_code": "EY",
+   "published": "2026-10-01",
+   "url": "https://www.ey.com/en_gl/insights/private-equity/pulse",
+   "status": "queue",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment;Exits & liquidity;Fundraising",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Data update",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search; not opened. Latest quarter date estimated.",
+   "file_stem": "2026-10_EY_BO_GLB_private-equity-pulse-quarterly"
+  },
+  {
+   "id": "PC021",
+   "title": "PE/VC roundup October 2026 (EY-IVCA)",
+   "publisher": "EY India / IVCA",
+   "pub_code": "EY",
+   "published": "2026-11-24",
+   "url": "https://www.ey.com/en_in/industries/private-equity/pe-vc-monthly-roundup",
+   "status": "brief",
+   "asset_class": "Growth & VC",
+   "lifecycle": "Deals & deployment;Exits & liquidity;Fundraising",
+   "region": "India",
+   "sector": "Cross-sector",
+   "content_type": "Data update",
+   "themes": "",
+   "takeaway": "India PE/VC investment reached $8.7bn in October 2026, 84% of it from large deals, while exits fell to $544m, the weakest month since July 2022.",
+   "checked_on": "2026-12-17",
+   "note": "Date is EY India's press release for the October roundup.",
+   "file_stem": "2026-11_EY_VC_IND_ey-ivca-pe-vc-roundup-october"
+  },
+  {
+   "id": "PC022",
+   "title": "Global M&A trends in private equity and principal investors: 2026 outlook",
+   "publisher": "PwC",
+   "pub_code": "PWC",
+   "published": "2026-01-27",
+   "url": "https://www.pwc.com/gx/en/services/deals/trends/2026/private-equity.html",
+   "status": "brief",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment;Fundraising;Exits & liquidity",
+   "region": "Global",
+   "sector": "Technology",
+   "content_type": "Outlook",
+   "themes": "AI;GP consolidation",
+   "takeaway": "PE dealmaking is fewer but larger: deal value nearly $2tn in 2025 on fewer deals, the PE-backed company backlog grew to about 32,500, and AI shapes both targets and process.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-01_PWC_BO_GLB_pwc-pe-mna-outlook-2026"
+  },
+  {
+   "id": "PC023",
+   "title": "2026 private capital outlook: four predictions",
+   "publisher": "PwC US",
+   "pub_code": "PWC",
+   "published": "2026-01-15",
+   "url": "https://www.pwc.com/us/en/services/tax/library/2026-private-capital-outlook.html",
+   "status": "queue",
+   "asset_class": "Multi-asset",
+   "lifecycle": "Fundraising;Exits & liquidity",
+   "region": "North America",
+   "sector": "Cross-sector",
+   "content_type": "Outlook",
+   "themes": "Liquidity & DPI",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search; not opened. Day estimated.",
+   "file_stem": "2026-01_PWC_MULTI_NAM_2026-private-capital-outlook-four-predictions"
+  },
+  {
+   "id": "PC024",
+   "title": "Private capital outlook",
+   "publisher": "Deloitte",
+   "pub_code": "DEL",
+   "published": "2026-01-15",
+   "url": "https://www.deloitte.com/global/en/insights/industry/financial-services/financial-services-industry-outlooks/private-capital-outlook.html",
+   "status": "queue",
+   "asset_class": "Multi-asset",
+   "lifecycle": "GP strategy",
+   "region": "Global",
+   "sector": "Financial services",
+   "content_type": "Outlook",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search; not opened. Date estimated.",
+   "file_stem": "2026-01_DEL_MULTI_GLB_private-capital-outlook"
+  },
+  {
+   "id": "PC025",
+   "title": "Q3'26 Pulse of Private Equity: U.S. and global investment trends",
+   "publisher": "KPMG US",
+   "pub_code": "KPMG",
+   "published": "2026-10-30",
+   "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.htm",
+   "status": "brief",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment;Exits & liquidity;Fundraising",
+   "region": "North America",
+   "sector": "Energy & infrastructure;Industrials",
+   "content_type": "Data update",
+   "themes": "Liquidity & DPI;Continuation vehicles;AI",
+   "takeaway": "Global PE investment reached $1.5tn by Q3 2026, but US fundraising of $221bn is the lowest since 2020, so GPs lean on continuation vehicles for liquidity.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-10_KPMG_BO_NAM_kpmg-pulse-of-pe-q3-2026"
+  },
+  {
+   "id": "PC026",
+   "title": "2026 Market Overview",
+   "publisher": "Hamilton Lane",
+   "pub_code": "HL",
+   "published": "2026-01-15",
+   "url": "https://www.hamiltonlane.com/2026-market-overview",
+   "status": "queue",
+   "asset_class": "Multi-asset",
+   "lifecycle": "Exits & liquidity;Returns & performance",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Outlook",
+   "themes": "Liquidity & DPI;AI",
+   "takeaway": "",
+   "checked_on": "2026-12-17",
+   "note": "Opened: landing page has no figures; full report not read. Date estimated.",
+   "file_stem": "2026-01_HL_MULTI_GLB_2026-market-overview"
+  },
+  {
+   "id": "PC027",
+   "title": "Global Secondary Market Review, July 2026",
+   "publisher": "Jefferies",
+   "pub_code": "JEF",
+   "published": "2026-07-15",
+   "url": "https://www.jefferies.com/wp-content/uploads/sites/4/2026/07/Jefferies-Global-Secondary-Market-Review-July-2026.pdf",
+   "status": "queue",
+   "asset_class": "Secondaries",
+   "lifecycle": "Exits & liquidity",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Data update",
+   "themes": "Continuation vehicles",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search (direct PDF); not opened. Day estimated.",
+   "file_stem": "2026-07_JEF_SEC_GLB_global-secondary-market-review-july-2026"
+  },
+  {
+   "id": "PC028",
+   "title": "Lazard Interim 2026 Secondary Market Report",
+   "publisher": "Lazard",
+   "pub_code": "LAZ",
+   "published": "2026-08-13",
+   "url": "https://www.lazard.com/research-insights/financial-advisory/lazard-interim-2026-secondary-market-report/",
+   "status": "brief",
+   "asset_class": "Secondaries",
+   "lifecycle": "Exits & liquidity",
+   "region": "Global",
+   "sector": "Technology;Healthcare;Industrials",
+   "content_type": "Data update",
+   "themes": "Continuation vehicles;Liquidity & DPI",
+   "takeaway": "Secondary volume set a first-half record of about $124bn (+28%), split evenly between GP-led and LP-led deals; Lazard forecasts $275bn for 2026.",
+   "checked_on": "2026-12-17",
+   "note": "",
+   "file_stem": "2026-08_LAZ_SEC_GLB_lazard-interim-2026-secondary-market"
+  },
+  {
+   "id": "PC029",
+   "title": "Investing in Europe: Private Equity Activity 2025",
+   "publisher": "Invest Europe",
+   "pub_code": "IE",
+   "published": "2026-05-07",
+   "url": "https://tech.eu/2026/05/07/investing-in-europe-private-equity-activity-2025-report-highlights-strong-fundraising-and-investment-performance/",
+   "status": "queue",
+   "asset_class": "Growth & VC",
+   "lifecycle": "Fundraising;Deals & deployment",
+   "region": "Europe",
+   "sector": "Cross-sector",
+   "content_type": "Annual report",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "News coverage found; get the report from investeurope.eu.",
+   "file_stem": "2026-05_IE_VC_EUR_investing-in-europe-private-equity-activity"
+  },
+  {
+   "id": "PC030",
+   "title": "Report on Investment Activity 2025",
+   "publisher": "BVCA",
+   "pub_code": "BVCA",
+   "published": "2026-05-05",
+   "url": "https://www.ukprivatecapital.co.uk/resource/report-on-investment-activity-2025.html",
+   "status": "queue",
+   "asset_class": "Growth & VC",
+   "lifecycle": "Deals & deployment",
+   "region": "UK",
+   "sector": "Cross-sector",
+   "content_type": "Annual report",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search; not opened.",
+   "file_stem": "2026-05_BVCA_VC_UK_report-on-investment-activity-2025"
+  },
+  {
+   "id": "PC031",
+   "title": "CMS European Private Equity Study 2026",
+   "publisher": "CMS",
+   "pub_code": "CMS",
+   "published": "2026-04-01",
+   "url": "https://cms.law/en/int/publication/cms-european-private-equity-study-2026",
+   "status": "queue",
+   "asset_class": "Buyout",
+   "lifecycle": "Deals & deployment",
+   "region": "Europe",
+   "sector": "Cross-sector",
+   "content_type": "Legal & regulatory",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search; not opened. Month estimated.",
+   "file_stem": "2026-04_CMS_BO_EUR_cms-european-private-equity-study-2026"
+  },
+  {
+   "id": "PC032",
+   "title": "Secondaries H1 2026 update",
+   "publisher": "Ropes & Gray",
+   "pub_code": "RG",
+   "published": "2026-09-01",
+   "url": "https://www.ropesgray.com/en/insights/alerts/2026/09/secondaries-h1-2026-update",
+   "status": "queue",
+   "asset_class": "Secondaries",
+   "lifecycle": "Exits & liquidity",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Legal & regulatory",
+   "themes": "Continuation vehicles",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Found by search; not opened.",
+   "file_stem": "2026-09_RG_SEC_GLB_secondaries-h1-2026-update"
+  },
+  {
+   "id": "PC033",
+   "title": "Private Equity in 2026 (Preqin Global Reports)",
+   "publisher": "Preqin",
+   "pub_code": "PRQ",
+   "published": "2026-01-15",
+   "url": "https://www.preqin.com/insights/global-reports/private-equity-in-2026",
+   "status": "queue",
+   "asset_class": "Multi-asset",
+   "lifecycle": "Fundraising;Returns & performance",
+   "region": "Global",
+   "sector": "Cross-sector",
+   "content_type": "Annual report",
+   "themes": "",
+   "takeaway": "",
+   "checked_on": "",
+   "note": "Free version is a summary behind a sign-up form. Optional.",
+   "file_stem": "2026-01_PRQ_MULTI_GLB_private-equity-in-2026-preqin-global"
+  }
+ ],
+ "briefs": {
+  "PC001": {
+   "slug": "global-private-equity-report-2026",
+   "authors": "Hugh MacArthur, Rebecca Burack, Graham Rose, Alexander Schmitz, Kiki Yang, Sebastien Lamy",
+   "takeaway": "2025 was a recovery year for buyouts in value but not in breadth. Deal and exit value jumped on a handful of megadeals, while deal counts, fundraising and distributions stayed weak, so 2026 rewards managers who can create value at high entry prices and high rates.",
+   "points": [
+    {
+     "text": "Global buyout investment rose 44% to $904 billion in 2025.",
+     "where": "Investments"
+    },
+    {
+     "text": "The number of buyout deals fell 6% to 3,018 transactions in 2025.",
+     "where": "Investments"
+    },
+    {
+     "text": "Global buyout-backed exit value rose 47% to $717 billion in 2025, while exit count fell 2% to 1,570.",
+     "where": "Exits"
+    },
+    {
+     "text": "Buyout fundraising, the largest category, fell 16% to $395 billion in 2025.",
+     "where": "Fund-raising"
+    },
+    {
+     "text": "Distributions as a share of NAV stayed at about 14%, a level last seen in 2008-09.",
+     "where": "Returns"
+    }
+   ],
+   "so_what": [
+    "Headline growth hides narrow activity: when a client cites 'record deal value', check the deal count.",
+    "Liquidity is the pressure point: expect LP questions on DPI, secondaries and continuation vehicles.",
+    "Pair with McKinsey PC006 for a second view of the same year; the two differ on scope (buyout only vs all PE)."
+   ],
+   "file": "briefs/2026-02_BAIN_BO_GLB_global-private-equity-report-2026.md",
+   "markdown": "# Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)\n\n**Bain & Company** \u00b7 published 2026-02-22 \u00b7 Hugh MacArthur, Rebecca Burack, Graham Rose, Alexander Schmitz, Kiki Yang, Sebastien Lamy  \nSource: <https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/> \u00b7 checked 2026-12-17 \u00b7 library id `PC001`\n\n## Key takeaway\n\n2025 was a recovery year for buyouts in value but not in breadth. Deal and exit value jumped on a handful of megadeals, while deal counts, fundraising and distributions stayed weak, so 2026 rewards managers who can create value at high entry prices and high rates.\n\n## Data points\n\n1. Global buyout investment rose 44% to $904 billion in 2025. *(Where: Investments)*\n2. The number of buyout deals fell 6% to 3,018 transactions in 2025. *(Where: Investments)*\n3. Global buyout-backed exit value rose 47% to $717 billion in 2025, while exit count fell 2% to 1,570. *(Where: Exits)*\n4. Buyout fundraising, the largest category, fell 16% to $395 billion in 2025. *(Where: Fund-raising)*\n5. Distributions as a share of NAV stayed at about 14%, a level last seen in 2008-09. *(Where: Returns)*\n\n## So what for a consultant\n\n- Headline growth hides narrow activity: when a client cites 'record deal value', check the deal count.\n- Liquidity is the pressure point: expect LP questions on DPI, secondaries and continuation vehicles.\n- Pair with McKinsey PC006 for a second view of the same year; the two differ on scope (buyout only vs all PE).\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Buyout |\n| Lifecycle | Deals & deployment, Exits & liquidity, Fundraising, Returns & performance |\n| Region | Global |\n| Sector | Cross-sector |\n| Content type | Annual report |\n| Themes | Liquidity & DPI, GP consolidation |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC003": {
+   "slug": "india-private-equity-report-2026",
+   "authors": "Aditya Shukla, Sriwatsan Krishnan, Prabhav Kashyap Addepalli, Prateek Manudhanya, Alekhya Audi",
+   "takeaway": "India moved into a more disciplined phase in 2025: total PE-VC investment fell as large-cap deals slowed, but more, smaller deals were done and exits held up, so the story is selectivity rather than retreat.",
+   "points": [
+    {
+     "text": "India PE-VC investment fell about 17% to roughly $36 billion in 2025.",
+     "where": "Executive summary"
+    },
+    {
+     "text": "India deal volume rose about 10% in 2025 while average deal size fell about 25%.",
+     "where": "Executive summary"
+    },
+    {
+     "text": "India exits rose a modest 3% to about $34 billion in 2025, with public markets still the largest exit route.",
+     "where": "Executive summary"
+    },
+    {
+     "text": "Consumer/retail and manufacturing/industrial deals gained momentum in India, while IT/ITeS and healthcare slowed.",
+     "where": "Executive summary"
+    },
+    {
+     "text": "Bain and IVCA describe India fundraising as robust and the outlook as cautiously optimistic, without figures on the summary page.",
+     "where": "Executive summary"
+    }
+   ],
+   "so_what": [
+    "For India mandates, lead with deal discipline and exit routes, not headline capital.",
+    "Sector rotation toward consumer and manufacturing is a good angle for proposals on Indian mid-market assets.",
+    "Monthly data from EY-IVCA (PC021) updates this annual view."
+   ],
+   "file": "briefs/2026-05_BAIN_VC_IND_india-private-equity-report-2026.md",
+   "markdown": "# India Private Equity Report 2026\n\n**Bain & Company / IVCA** \u00b7 published 2026-05-14 \u00b7 Aditya Shukla, Sriwatsan Krishnan, Prabhav Kashyap Addepalli, Prateek Manudhanya, Alekhya Audi  \nSource: <https://www.bain.com/insights/india-private-equity-report-2026/> \u00b7 checked 2026-12-17 \u00b7 library id `PC003`\n\n## Key takeaway\n\nIndia moved into a more disciplined phase in 2025: total PE-VC investment fell as large-cap deals slowed, but more, smaller deals were done and exits held up, so the story is selectivity rather than retreat.\n\n## Data points\n\n1. India PE-VC investment fell about 17% to roughly $36 billion in 2025. *(Where: Executive summary)*\n2. India deal volume rose about 10% in 2025 while average deal size fell about 25%. *(Where: Executive summary)*\n3. India exits rose a modest 3% to about $34 billion in 2025, with public markets still the largest exit route. *(Where: Executive summary)*\n4. Consumer/retail and manufacturing/industrial deals gained momentum in India, while IT/ITeS and healthcare slowed. *(Where: Executive summary)*\n5. Bain and IVCA describe India fundraising as robust and the outlook as cautiously optimistic, without figures on the summary page. *(Where: Executive summary)*\n\n## So what for a consultant\n\n- For India mandates, lead with deal discipline and exit routes, not headline capital.\n- Sector rotation toward consumer and manufacturing is a good angle for proposals on Indian mid-market assets.\n- Monthly data from EY-IVCA (PC021) updates this annual view.\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Growth & VC |\n| Lifecycle | Deals & deployment, Exits & liquidity, Fundraising |\n| Region | India |\n| Sector | Consumer & retail, Industrials |\n| Content type | Annual report |\n| Themes | \u2013 |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC006": {
+   "slug": "gpmr-2026-private-equity",
+   "authors": "McKinsey Private Capital Practice",
+   "takeaway": "2025 brought a strong rebound in buyouts, exits and IPOs, but longer holds, ageing dry powder and weak distributions mean future returns must come from operations rather than multiple expansion and cheap leverage.",
+   "points": [
+    {
+     "text": "Closed-end private equity fundraising fell 17% to about $616 billion in 2025.",
+     "where": "Fundraisers, Exhibit 8"
+    },
+    {
+     "text": "Buyout and growth deals above $500 million rose 44% to $1.1 trillion in 2025.",
+     "where": "Entries, Exhibit 1"
+    },
+    {
+     "text": "The median buyout purchase multiple rose from 11.3x EBITDA in 2024 to 11.8x in 2025.",
+     "where": "More technical, demanding terrain, Exhibit 3"
+    },
+    {
+     "text": "Private equity exit value rose 41% to $1.3 trillion in 2025.",
+     "where": "Exits, Exhibit 5"
+    },
+    {
+     "text": "Top-quartile global buyout returns averaged 8% in 2025, against 18% for the S&P 500 and 22% for MSCI World.",
+     "where": "More technical, demanding terrain"
+    },
+    {
+     "text": "DPI was 6% in the 12 months to June 2025, against a 2015-19 average of 16%.",
+     "where": "Different equipment needed going forward"
+    },
+    {
+     "text": "52% of buyout-backed portfolio companies had been held for four years or longer in 2025.",
+     "where": "Exits"
+    }
+   ],
+   "so_what": [
+    "The public-market gap (8% vs 18%) is the uncomfortable number LPs will raise; have the dispersion data (BCG PC016) ready.",
+    "Entry multiples rose while DPI fell: value-creation plans, not leverage, carry the case.",
+    "Use with the credit (PC007), infrastructure (PC008) and real estate (PC009) chapters for a full private-markets view."
+   ],
+   "file": "briefs/2026-02_MCK_BO_GLB_gpmr-2026-private-equity.md",
+   "markdown": "# Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)\n\n**McKinsey & Company** \u00b7 published 2026-02-10 \u00b7 McKinsey Private Capital Practice  \nSource: <https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity> \u00b7 checked 2026-12-17 \u00b7 library id `PC006`\n\n## Key takeaway\n\n2025 brought a strong rebound in buyouts, exits and IPOs, but longer holds, ageing dry powder and weak distributions mean future returns must come from operations rather than multiple expansion and cheap leverage.\n\n## Data points\n\n1. Closed-end private equity fundraising fell 17% to about $616 billion in 2025. *(Where: Fundraisers, Exhibit 8)*\n2. Buyout and growth deals above $500 million rose 44% to $1.1 trillion in 2025. *(Where: Entries, Exhibit 1)*\n3. The median buyout purchase multiple rose from 11.3x EBITDA in 2024 to 11.8x in 2025. *(Where: More technical, demanding terrain, Exhibit 3)*\n4. Private equity exit value rose 41% to $1.3 trillion in 2025. *(Where: Exits, Exhibit 5)*\n5. Top-quartile global buyout returns averaged 8% in 2025, against 18% for the S&P 500 and 22% for MSCI World. *(Where: More technical, demanding terrain)*\n6. DPI was 6% in the 12 months to June 2025, against a 2015-19 average of 16%. *(Where: Different equipment needed going forward)*\n7. 52% of buyout-backed portfolio companies had been held for four years or longer in 2025. *(Where: Exits)*\n\n## So what for a consultant\n\n- The public-market gap (8% vs 18%) is the uncomfortable number LPs will raise; have the dispersion data (BCG PC016) ready.\n- Entry multiples rose while DPI fell: value-creation plans, not leverage, carry the case.\n- Use with the credit (PC007), infrastructure (PC008) and real estate (PC009) chapters for a full private-markets view.\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Buyout |\n| Lifecycle | Deals & deployment, Exits & liquidity, Fundraising, Returns & performance, Value creation |\n| Region | Global |\n| Sector | Cross-sector |\n| Content type | Annual report |\n| Themes | Liquidity & DPI, Rates & macro |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC007": {
+   "slug": "gpmr-2026-private-credit",
+   "authors": "Hyder Kazimi, John Spivey, Warren Teichner",
+   "takeaway": "Private credit is turning from a simple leveraged-lending market into a broader set of strategies and vehicles; growth slowed and spreads tightened in 2025, so managers are moving from fast deployment to careful underwriting.",
+   "points": [
+    {
+     "text": "US direct lending volume fell about 10% in 2025 and deal count fell about 16%.",
+     "where": "Dealmaking retrenches"
+    },
+    {
+     "text": "Global new-issue direct loan median spreads fell to 544 basis points at end-2025 from 596 at end-2024.",
+     "where": "Competition intensifies, Exhibit 2"
+    },
+    {
+     "text": "Closed-end private credit fundraising fell 16% to about $165 billion in 2025.",
+     "where": "Fundraisers, Exhibit 3"
+    },
+    {
+     "text": "Pooled net IRR for private credit was 8.5% in 2025, up from 7.0% in 2024.",
+     "where": "Performance held steady"
+    },
+    {
+     "text": "BDC redemptions averaged 4.5% of NAV in Q4 2025, based on Fitch Ratings analysis.",
+     "where": "Wealth channel and intermittent-liquidity vehicles"
+    }
+   ],
+   "so_what": [
+    "Tighter spreads plus slower volume point to margin pressure for lenders: a theme for credit-manager strategy work.",
+    "Wealth-channel redemptions are a live risk for semi-liquid vehicles."
+   ],
+   "file": "briefs/2026-06_MCK_PCR_GLB_gpmr-2026-private-credit.md",
+   "markdown": "# Private credit in 2025: A maturing industry navigates change (GPMR 2026)\n\n**McKinsey & Company** \u00b7 published 2026-06-09 \u00b7 Hyder Kazimi, John Spivey, Warren Teichner  \nSource: <https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-credit> \u00b7 checked 2026-12-17 \u00b7 library id `PC007`\n\n## Key takeaway\n\nPrivate credit is turning from a simple leveraged-lending market into a broader set of strategies and vehicles; growth slowed and spreads tightened in 2025, so managers are moving from fast deployment to careful underwriting.\n\n## Data points\n\n1. US direct lending volume fell about 10% in 2025 and deal count fell about 16%. *(Where: Dealmaking retrenches)*\n2. Global new-issue direct loan median spreads fell to 544 basis points at end-2025 from 596 at end-2024. *(Where: Competition intensifies, Exhibit 2)*\n3. Closed-end private credit fundraising fell 16% to about $165 billion in 2025. *(Where: Fundraisers, Exhibit 3)*\n4. Pooled net IRR for private credit was 8.5% in 2025, up from 7.0% in 2024. *(Where: Performance held steady)*\n5. BDC redemptions averaged 4.5% of NAV in Q4 2025, based on Fitch Ratings analysis. *(Where: Wealth channel and intermittent-liquidity vehicles)*\n\n## So what for a consultant\n\n- Tighter spreads plus slower volume point to margin pressure for lenders: a theme for credit-manager strategy work.\n- Wealth-channel redemptions are a live risk for semi-liquid vehicles.\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Private credit |\n| Lifecycle | Fundraising, Deals & deployment, Returns & performance |\n| Region | Global |\n| Sector | Cross-sector |\n| Content type | Annual report |\n| Themes | Private wealth |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC008": {
+   "slug": "gpmr-2026-infrastructure",
+   "authors": "McKinsey Private Capital Practice and Infrastructure Special Initiative",
+   "takeaway": "Private capital is filling a widening infrastructure gap: fundraising and deployment hit records in 2025, but longer holds and the lowest DPI on record mean managers must create value operationally.",
+   "points": [
+    {
+     "text": "Global infrastructure needs total about $106 trillion of cumulative investment through 2040.",
+     "where": "The world's $106 trillion infrastructure need"
+    },
+    {
+     "text": "Closed-end infrastructure fundraising reached nearly $200 billion in 2025, above the previous high of $180 billion in 2022.",
+     "where": "2025: The surge of private capital"
+    },
+    {
+     "text": "51% of about 300 surveyed LPs plan to raise infrastructure allocations over three years, ahead of buyout (35%) and real estate (30%).",
+     "where": "LPs increase allocations"
+    },
+    {
+     "text": "Infrastructure dry powder fell to 23% of AUM by mid-2025, nearly half the prior decade's highs.",
+     "where": "Dry powder moderates"
+    },
+    {
+     "text": "Five-year infrastructure DPI fell to about 13%, from a median of about 40% in the mid-2010s.",
+     "where": "Capital investment for the long term, Exhibit 9"
+    }
+   ],
+   "so_what": [
+    "Infrastructure is the asset class LPs most want more of: useful for fundraising strategy work.",
+    "The DPI drop matters for core infrastructure, which was sold to LPs on steady cash yield."
+   ],
+   "file": "briefs/2026-03_MCK_INF_GLB_gpmr-2026-infrastructure.md",
+   "markdown": "# Infrastructure: Investing to support global growth (GPMR 2026)\n\n**McKinsey & Company** \u00b7 published 2026-03-23 \u00b7 McKinsey Private Capital Practice and Infrastructure Special Initiative  \nSource: <https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/infrastructure> \u00b7 checked 2026-12-17 \u00b7 library id `PC008`\n\n## Key takeaway\n\nPrivate capital is filling a widening infrastructure gap: fundraising and deployment hit records in 2025, but longer holds and the lowest DPI on record mean managers must create value operationally.\n\n## Data points\n\n1. Global infrastructure needs total about $106 trillion of cumulative investment through 2040. *(Where: The world's $106 trillion infrastructure need)*\n2. Closed-end infrastructure fundraising reached nearly $200 billion in 2025, above the previous high of $180 billion in 2022. *(Where: 2025: The surge of private capital)*\n3. 51% of about 300 surveyed LPs plan to raise infrastructure allocations over three years, ahead of buyout (35%) and real estate (30%). *(Where: LPs increase allocations)*\n4. Infrastructure dry powder fell to 23% of AUM by mid-2025, nearly half the prior decade's highs. *(Where: Dry powder moderates)*\n5. Five-year infrastructure DPI fell to about 13%, from a median of about 40% in the mid-2010s. *(Where: Capital investment for the long term, Exhibit 9)*\n\n## So what for a consultant\n\n- Infrastructure is the asset class LPs most want more of: useful for fundraising strategy work.\n- The DPI drop matters for core infrastructure, which was sold to LPs on steady cash yield.\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Infrastructure |\n| Lifecycle | Fundraising, Exits & liquidity, Value creation |\n| Region | Global |\n| Sector | Energy & infrastructure |\n| Content type | Annual report |\n| Themes | Liquidity & DPI |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC009": {
+   "slug": "gpmr-2026-real-estate",
+   "authors": "McKinsey Real Estate Practice",
+   "takeaway": "Real estate is not returning to its old normal: returns that came from falling cap rates now depend on asset selection, capital structure and scale, with activity recovering in pockets such as data centres.",
+   "points": [
+    {
+     "text": "Global real estate deal value rose about 12% to $873 billion in 2025, with transaction count broadly flat.",
+     "where": "A look at 2025, Exhibit 1"
+    },
+    {
+     "text": "Data centre deal volumes rose 37% in 2025.",
+     "where": "A look at 2025, Exhibit 1"
+    },
+    {
+     "text": "Closed-end real estate fundraising rose about 16% to $146 billion in 2025, still about 50% below pre-pandemic peaks.",
+     "where": "A look at 2025, Exhibit 2"
+    },
+    {
+     "text": "Asset selection explained about 70% of real estate performance differences in 2025.",
+     "where": "Investment: Shifting from market selection to asset selection"
+    },
+    {
+     "text": "Agentic AI could create $430 billion to $550 billion of value a year across real estate, construction and development.",
+     "where": "AI: Accelerating from pilot to production"
+    }
+   ],
+   "so_what": [
+    "Data centres link real estate, infrastructure and AI themes: tag across all three when capturing deal decks.",
+    "The asset-selection finding supports operating-partner and underwriting propositions."
+   ],
+   "file": "briefs/2026-03_MCK_RE_GLB_gpmr-2026-real-estate.md",
+   "markdown": "# Real estate builds on new terrain (GPMR 2026)\n\n**McKinsey & Company** \u00b7 published 2026-03-10 \u00b7 McKinsey Real Estate Practice  \nSource: <https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/real-estate> \u00b7 checked 2026-12-17 \u00b7 library id `PC009`\n\n## Key takeaway\n\nReal estate is not returning to its old normal: returns that came from falling cap rates now depend on asset selection, capital structure and scale, with activity recovering in pockets such as data centres.\n\n## Data points\n\n1. Global real estate deal value rose about 12% to $873 billion in 2025, with transaction count broadly flat. *(Where: A look at 2025, Exhibit 1)*\n2. Data centre deal volumes rose 37% in 2025. *(Where: A look at 2025, Exhibit 1)*\n3. Closed-end real estate fundraising rose about 16% to $146 billion in 2025, still about 50% below pre-pandemic peaks. *(Where: A look at 2025, Exhibit 2)*\n4. Asset selection explained about 70% of real estate performance differences in 2025. *(Where: Investment: Shifting from market selection to asset selection)*\n5. Agentic AI could create $430 billion to $550 billion of value a year across real estate, construction and development. *(Where: AI: Accelerating from pilot to production)*\n\n## So what for a consultant\n\n- Data centres link real estate, infrastructure and AI themes: tag across all three when capturing deal decks.\n- The asset-selection finding supports operating-partner and underwriting propositions.\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Real estate |\n| Lifecycle | Deals & deployment, Fundraising, Value creation |\n| Region | Global |\n| Sector | Energy & infrastructure |\n| Content type | Annual report |\n| Themes | AI |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC010": {
+   "slug": "private-capital-push-for-bigger-mna",
+   "authors": "Kamil Kaczmarski, Adam Khadra",
+   "takeaway": "Scale and multi-strategy breadth increasingly decide which managers win capital, so private markets are consolidating and M&A between managers is becoming the quickest way to build a broad platform.",
+   "points": [
+    {
+     "text": "Managers with more than $10 billion of AUM have steadily gained share of global fundraising over two decades.",
+     "where": "Key takeaways; Private market consolidation is reshaping the competitive landscape"
+    },
+    {
+     "text": "Oliver Wyman expects private-market AUM to grow about 12% a year over five years, against about 8% for liquid asset classes.",
+     "where": "Key takeaways"
+    },
+    {
+     "text": "Oliver Wyman counts an active product as a strategy that raised more than $100 million in the past five years.",
+     "where": "Exhibit 1"
+    },
+    {
+     "text": "Oliver Wyman argues manager M&A drives revenue growth, margin expansion and multiple expansion, without giving figures.",
+     "where": "Key takeaways"
+    }
+   ],
+   "so_what": [
+    "Core Oliver Wyman point of view for GP-strategy work: know it before any interview or client meeting.",
+    "Exhibit values are images, so capture them by hand when the PDF is filed."
+   ],
+   "file": "briefs/2026-06_OW_MULTI_GLB_private-capital-push-for-bigger-mna.md",
+   "markdown": "# Private capital's push for bigger and better M&A deals\n\n**Oliver Wyman** \u00b7 published 2026-06-07 \u00b7 Kamil Kaczmarski, Adam Khadra  \nSource: <https://www.oliverwyman.com/en/insights/race-for-scale-in-private-markets/> \u00b7 checked 2026-12-17 \u00b7 library id `PC010`\n\n## Key takeaway\n\nScale and multi-strategy breadth increasingly decide which managers win capital, so private markets are consolidating and M&A between managers is becoming the quickest way to build a broad platform.\n\n## Data points\n\n1. Managers with more than $10 billion of AUM have steadily gained share of global fundraising over two decades. *(Where: Key takeaways; Private market consolidation is reshaping the competitive landscape)*\n2. Oliver Wyman expects private-market AUM to grow about 12% a year over five years, against about 8% for liquid asset classes. *(Where: Key takeaways)*\n3. Oliver Wyman counts an active product as a strategy that raised more than $100 million in the past five years. *(Where: Exhibit 1)*\n4. Oliver Wyman argues manager M&A drives revenue growth, margin expansion and multiple expansion, without giving figures. *(Where: Key takeaways)*\n\n## So what for a consultant\n\n- Core Oliver Wyman point of view for GP-strategy work: know it before any interview or client meeting.\n- Exhibit values are images, so capture them by hand when the PDF is filed.\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Multi-asset |\n| Lifecycle | GP strategy, Fundraising |\n| Region | Global |\n| Sector | Financial services |\n| Content type | Insight article |\n| Themes | GP consolidation |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC016": {
+   "slug": "pe-advantage-shifting-not-shrinking",
+   "authors": "Mark Harris, Ihab Khalil, Nolan Harte, Johannes Glugla, Christy Carter, Andrew Claerhout",
+   "takeaway": "Private equity keeps a structural edge, but with rate and multiple tailwinds fading, operating skill becomes visible and measurable, so LPs can back repeatable operators and GPs must prove their value creation.",
+   "points": [
+    {
+     "text": "For 2013-2018 vintages, top-quartile managers had about 45% odds of repeating top-quartile performance and about 80% odds of staying in the top half.",
+     "where": "Why PE still merits a central role in portfolio construction"
+    },
+    {
+     "text": "From 2003 to 2022, top-quartile funds beat bottom-quartile funds by about 13 points of annual IRR (20.7% vs 7.5%).",
+     "where": "Why PE still merits a central role in portfolio construction"
+    },
+    {
+     "text": "Skipping the three worst vintages of the past 20 years would have added only 0.8 percentage points of return versus steady investing.",
+     "where": "Steady PE allocation preserves diversification and returns potential"
+    },
+    {
+     "text": "Every extra $10 million of EBITDA can add about $100 million to $120 million of equity value at exit.",
+     "where": "PE-backed firms may be positioned to capitalize on AI faster"
+    },
+    {
+     "text": "Specialised funds deliver returns about 200 basis points higher than generalist funds.",
+     "where": "What investors and managers should do now"
+    }
+   ],
+   "so_what": [
+    "Persistence data answers the 'why not just buy the index' question in LP conversations.",
+    "The specialist premium supports sector-focused fund strategies."
+   ],
+   "file": "briefs/2026-01_BCG_BO_GLB_pe-advantage-shifting-not-shrinking.md",
+   "markdown": "# Private Equity's Advantage Is Shifting, Not Shrinking\n\n**BCG** \u00b7 published 2026-01-14 \u00b7 Mark Harris, Ihab Khalil, Nolan Harte, Johannes Glugla, Christy Carter, Andrew Claerhout  \nSource: <https://www.bcg.com/publications/2026/private-equitys-advantage-is-shifting-not-shrinking> \u00b7 checked 2026-12-17 \u00b7 library id `PC016`\n\n## Key takeaway\n\nPrivate equity keeps a structural edge, but with rate and multiple tailwinds fading, operating skill becomes visible and measurable, so LPs can back repeatable operators and GPs must prove their value creation.\n\n## Data points\n\n1. For 2013-2018 vintages, top-quartile managers had about 45% odds of repeating top-quartile performance and about 80% odds of staying in the top half. *(Where: Why PE still merits a central role in portfolio construction)*\n2. From 2003 to 2022, top-quartile funds beat bottom-quartile funds by about 13 points of annual IRR (20.7% vs 7.5%). *(Where: Why PE still merits a central role in portfolio construction)*\n3. Skipping the three worst vintages of the past 20 years would have added only 0.8 percentage points of return versus steady investing. *(Where: Steady PE allocation preserves diversification and returns potential)*\n4. Every extra $10 million of EBITDA can add about $100 million to $120 million of equity value at exit. *(Where: PE-backed firms may be positioned to capitalize on AI faster)*\n5. Specialised funds deliver returns about 200 basis points higher than generalist funds. *(Where: What investors and managers should do now)*\n\n## So what for a consultant\n\n- Persistence data answers the 'why not just buy the index' question in LP conversations.\n- The specialist premium supports sector-focused fund strategies.\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Buyout |\n| Lifecycle | Returns & performance, Value creation |\n| Region | Global |\n| Sector | Cross-sector |\n| Content type | Insight article |\n| Themes | AI, Rates & macro |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC021": {
+   "slug": "ey-ivca-pe-vc-roundup-october-2026",
+   "authors": "EY India with IVCA",
+   "takeaway": "Indian PE/VC investment jumped in October 2026 on a few large deals, but exits fell to their weakest month since July 2022, so headline investment overstates broad market health.",
+   "points": [
+    {
+     "text": "India PE/VC investment reached $8.7 billion across 123 deals in October 2026.",
+     "where": "Investments"
+    },
+    {
+     "text": "Large deals made up 84% of India's October 2026 PE/VC investment, and buyouts totalled $6.0 billion.",
+     "where": "Investments"
+    },
+    {
+     "text": "India exits were $544 million across 21 deals in October 2026, the weakest month since July 2022.",
+     "where": "Exits"
+    },
+    {
+     "text": "India fundraising was $1.9 billion across nine funds in October 2026.",
+     "where": "Fundraise"
+    }
+   ],
+   "so_what": [
+    "Monthly data is lumpy: one or two deals swing the total, so quote trailing averages in client material.",
+    "Use to refresh the annual Bain-IVCA view (PC003)."
+   ],
+   "file": "briefs/2026-11_EY_VC_IND_ey-ivca-pe-vc-roundup-october.md",
+   "markdown": "# PE/VC roundup October 2026 (EY-IVCA)\n\n**EY India / IVCA** \u00b7 published 2026-11-24 \u00b7 EY India with IVCA  \nSource: <https://www.ey.com/en_in/industries/private-equity/pe-vc-monthly-roundup> \u00b7 checked 2026-12-17 \u00b7 library id `PC021`\n\n## Key takeaway\n\nIndian PE/VC investment jumped in October 2026 on a few large deals, but exits fell to their weakest month since July 2022, so headline investment overstates broad market health.\n\n## Data points\n\n1. India PE/VC investment reached $8.7 billion across 123 deals in October 2026. *(Where: Investments)*\n2. Large deals made up 84% of India's October 2026 PE/VC investment, and buyouts totalled $6.0 billion. *(Where: Investments)*\n3. India exits were $544 million across 21 deals in October 2026, the weakest month since July 2022. *(Where: Exits)*\n4. India fundraising was $1.9 billion across nine funds in October 2026. *(Where: Fundraise)*\n\n## So what for a consultant\n\n- Monthly data is lumpy: one or two deals swing the total, so quote trailing averages in client material.\n- Use to refresh the annual Bain-IVCA view (PC003).\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Growth & VC |\n| Lifecycle | Deals & deployment, Exits & liquidity, Fundraising |\n| Region | India |\n| Sector | Cross-sector |\n| Content type | Data update |\n| Themes | \u2013 |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC022": {
+   "slug": "pwc-pe-mna-outlook-2026",
+   "authors": "Eric Janson",
+   "takeaway": "PE dealmaking is recovering through fewer, larger, higher-conviction deals while the backlog of unsold companies grows, and AI now shapes both what sponsors buy and how they run deals.",
+   "points": [
+    {
+     "text": "Global private equity deal value reached almost $2 trillion in 2025, up from about $1.6 trillion in 2024.",
+     "where": "Fewer but larger M&A transactions define the next phase"
+    },
+    {
+     "text": "The number of private equity deals fell to about 34,300 in 2025 from about 36,500.",
+     "where": "Fewer but larger M&A transactions define the next phase"
+    },
+    {
+     "text": "The global inventory of PE-backed companies rose to about 32,500 from 29,400 a year earlier.",
+     "where": "Secondary markets are easing exit pressure, but not eliminating it"
+    },
+    {
+     "text": "Institutional fundraising commitments fell 3.8% from $724 billion in 2024 to just under $700 billion in 2025.",
+     "where": "In fundraising, size matters"
+    },
+    {
+     "text": "PwC estimates $5 trillion to $8 trillion of AI-related capex will be needed by 2030.",
+     "where": "AI comes to the fore"
+    }
+   ],
+   "so_what": [
+    "PwC's deal value (almost $2tn) is wider in scope than Bain's buyout figure ($904bn): always say which definition you quote.",
+    "The 32,500-company backlog is a ready number for exit and secondaries discussions."
+   ],
+   "file": "briefs/2026-01_PWC_BO_GLB_pwc-pe-mna-outlook-2026.md",
+   "markdown": "# Global M&A trends in private equity and principal investors: 2026 outlook\n\n**PwC** \u00b7 published 2026-01-27 \u00b7 Eric Janson  \nSource: <https://www.pwc.com/gx/en/services/deals/trends/2026/private-equity.html> \u00b7 checked 2026-12-17 \u00b7 library id `PC022`\n\n## Key takeaway\n\nPE dealmaking is recovering through fewer, larger, higher-conviction deals while the backlog of unsold companies grows, and AI now shapes both what sponsors buy and how they run deals.\n\n## Data points\n\n1. Global private equity deal value reached almost $2 trillion in 2025, up from about $1.6 trillion in 2024. *(Where: Fewer but larger M&A transactions define the next phase)*\n2. The number of private equity deals fell to about 34,300 in 2025 from about 36,500. *(Where: Fewer but larger M&A transactions define the next phase)*\n3. The global inventory of PE-backed companies rose to about 32,500 from 29,400 a year earlier. *(Where: Secondary markets are easing exit pressure, but not eliminating it)*\n4. Institutional fundraising commitments fell 3.8% from $724 billion in 2024 to just under $700 billion in 2025. *(Where: In fundraising, size matters)*\n5. PwC estimates $5 trillion to $8 trillion of AI-related capex will be needed by 2030. *(Where: AI comes to the fore)*\n\n## So what for a consultant\n\n- PwC's deal value (almost $2tn) is wider in scope than Bain's buyout figure ($904bn): always say which definition you quote.\n- The 32,500-company backlog is a ready number for exit and secondaries discussions.\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Buyout |\n| Lifecycle | Deals & deployment, Fundraising, Exits & liquidity |\n| Region | Global |\n| Sector | Technology |\n| Content type | Outlook |\n| Themes | AI, GP consolidation |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC025": {
+   "slug": "kpmg-pulse-of-pe-q3-2026",
+   "authors": "KPMG US",
+   "takeaway": "PE activity to Q3 2026 is selective but strong, concentrated in AI infrastructure, energy and industrial supply chains, while weak exits and the lowest US fundraising since 2020 make liquidity the central problem.",
+   "points": [
+    {
+     "text": "US private equity deal value was $793.4 billion across 6,223 deals by Q3 2026.",
+     "where": "U.S. insights"
+    },
+    {
+     "text": "Global private equity investment reached $1.5 trillion across 14,650 deals by the end of Q3 2026.",
+     "where": "Global insights"
+    },
+    {
+     "text": "US private equity exits totalled $399.4 billion across 842 transactions by Q3 2026.",
+     "where": "Exit environment remains challenging and highly selective"
+    },
+    {
+     "text": "US private equity fundraising was $221.4 billion across 350 funds, the lowest level since 2020.",
+     "where": "PE fundraising at lowest level since 2020"
+    },
+    {
+     "text": "US funds above $1 billion raised $185.1 billion across 54 vehicles, most of the total.",
+     "where": "PE fundraising at lowest level since 2020"
+    }
+   ],
+   "so_what": [
+    "Megafunds took over 80% of US fundraising: evidence for the GP-consolidation theme (PC010).",
+    "Year-to-date figures: check the period before comparing with full-year reports."
+   ],
+   "file": "briefs/2026-10_KPMG_BO_NAM_kpmg-pulse-of-pe-q3-2026.md",
+   "markdown": "# Q3'26 Pulse of Private Equity: U.S. and global investment trends\n\n**KPMG US** \u00b7 published 2026-10-30 \u00b7 KPMG US  \nSource: <https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.htm> \u00b7 checked 2026-12-17 \u00b7 library id `PC025`\n\n## Key takeaway\n\nPE activity to Q3 2026 is selective but strong, concentrated in AI infrastructure, energy and industrial supply chains, while weak exits and the lowest US fundraising since 2020 make liquidity the central problem.\n\n## Data points\n\n1. US private equity deal value was $793.4 billion across 6,223 deals by Q3 2026. *(Where: U.S. insights)*\n2. Global private equity investment reached $1.5 trillion across 14,650 deals by the end of Q3 2026. *(Where: Global insights)*\n3. US private equity exits totalled $399.4 billion across 842 transactions by Q3 2026. *(Where: Exit environment remains challenging and highly selective)*\n4. US private equity fundraising was $221.4 billion across 350 funds, the lowest level since 2020. *(Where: PE fundraising at lowest level since 2020)*\n5. US funds above $1 billion raised $185.1 billion across 54 vehicles, most of the total. *(Where: PE fundraising at lowest level since 2020)*\n\n## So what for a consultant\n\n- Megafunds took over 80% of US fundraising: evidence for the GP-consolidation theme (PC010).\n- Year-to-date figures: check the period before comparing with full-year reports.\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Buyout |\n| Lifecycle | Deals & deployment, Exits & liquidity, Fundraising |\n| Region | North America |\n| Sector | Energy & infrastructure, Industrials |\n| Content type | Data update |\n| Themes | Liquidity & DPI, Continuation vehicles, AI |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  },
+  "PC028": {
+   "slug": "lazard-interim-2026-secondary-market",
+   "authors": "Lazard Financial Advisory",
+   "takeaway": "Secondaries set another first-half record in 2026 as GPs and LPs used them for liquidity; Lazard expects $275bn for the year, with buyers underwriting software assets more strictly and continuation vehicles spreading beyond technology.",
+   "points": [
+    {
+     "text": "Secondary market volume was about $124 billion in H1 2026, up about 28% and a first-half record.",
+     "where": "Introduction"
+    },
+    {
+     "text": "GP-led secondaries were $61 billion and LP-led transactions $63 billion in H1 2026.",
+     "where": "Introduction"
+    },
+    {
+     "text": "Lazard forecasts $275 billion of secondary volume for full-year 2026.",
+     "where": "Introduction"
+    },
+    {
+     "text": "$77 billion is earmarked for GP-led deals in H2 2026, more than the whole first-half GP-led market.",
+     "where": "Introduction"
+    },
+    {
+     "text": "Continuation vehicle issuance is spreading beyond technology into healthcare, industrials and services.",
+     "where": "Our key findings"
+    }
+   ],
+   "so_what": [
+    "Secondaries are now a main liquidity route, not a niche: relevant to every LP and GP liquidity question.",
+    "Secondary buyers are underwriting software assets more strictly: flag for tech-heavy portfolios."
+   ],
+   "file": "briefs/2026-08_LAZ_SEC_GLB_lazard-interim-2026-secondary-market.md",
+   "markdown": "# Lazard Interim 2026 Secondary Market Report\n\n**Lazard** \u00b7 published 2026-08-13 \u00b7 Lazard Financial Advisory  \nSource: <https://www.lazard.com/research-insights/financial-advisory/lazard-interim-2026-secondary-market-report/> \u00b7 checked 2026-12-17 \u00b7 library id `PC028`\n\n## Key takeaway\n\nSecondaries set another first-half record in 2026 as GPs and LPs used them for liquidity; Lazard expects $275bn for the year, with buyers underwriting software assets more strictly and continuation vehicles spreading beyond technology.\n\n## Data points\n\n1. Secondary market volume was about $124 billion in H1 2026, up about 28% and a first-half record. *(Where: Introduction)*\n2. GP-led secondaries were $61 billion and LP-led transactions $63 billion in H1 2026. *(Where: Introduction)*\n3. Lazard forecasts $275 billion of secondary volume for full-year 2026. *(Where: Introduction)*\n4. $77 billion is earmarked for GP-led deals in H2 2026, more than the whole first-half GP-led market. *(Where: Introduction)*\n5. Continuation vehicle issuance is spreading beyond technology into healthcare, industrials and services. *(Where: Our key findings)*\n\n## So what for a consultant\n\n- Secondaries are now a main liquidity route, not a niche: relevant to every LP and GP liquidity question.\n- Secondary buyers are underwriting software assets more strictly: flag for tech-heavy portfolios.\n\n## Tags\n\n| Field | Value |\n|---|---|\n| Asset class | Secondaries |\n| Lifecycle | Exits & liquidity |\n| Region | Global |\n| Sector | Technology, Healthcare, Industrials |\n| Content type | Data update |\n| Themes | Continuation vehicles, Liquidity & DPI |\n\n_Figures are quoted from the source page above. The report itself is not stored in this repository._\n"
+  }
+ },
+ "chunks": [
+  {
+   "doc": "PC001",
+   "publisher": "Bain & Company",
+   "title": "Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)",
+   "published": "2026-02-22",
+   "url": "https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/",
+   "id": "PC001-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "2025 was a recovery year for buyouts in value but not in breadth. Deal and exit value jumped on a handful of megadeals, while deal counts, fundraising and distributions stayed weak, so 2026 rewards managers who can create value at high entry prices and high rates."
+  },
+  {
+   "doc": "PC001",
+   "publisher": "Bain & Company",
+   "title": "Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)",
+   "published": "2026-02-22",
+   "url": "https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/",
+   "id": "PC001-P1",
+   "kind": "data",
+   "where": "Investments",
+   "text": "Global buyout investment rose 44% to $904 billion in 2025."
+  },
+  {
+   "doc": "PC001",
+   "publisher": "Bain & Company",
+   "title": "Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)",
+   "published": "2026-02-22",
+   "url": "https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/",
+   "id": "PC001-P2",
+   "kind": "data",
+   "where": "Investments",
+   "text": "The number of buyout deals fell 6% to 3,018 transactions in 2025."
+  },
+  {
+   "doc": "PC001",
+   "publisher": "Bain & Company",
+   "title": "Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)",
+   "published": "2026-02-22",
+   "url": "https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/",
+   "id": "PC001-P3",
+   "kind": "data",
+   "where": "Exits",
+   "text": "Global buyout-backed exit value rose 47% to $717 billion in 2025, while exit count fell 2% to 1,570."
+  },
+  {
+   "doc": "PC001",
+   "publisher": "Bain & Company",
+   "title": "Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)",
+   "published": "2026-02-22",
+   "url": "https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/",
+   "id": "PC001-P4",
+   "kind": "data",
+   "where": "Fund-raising",
+   "text": "Buyout fundraising, the largest category, fell 16% to $395 billion in 2025."
+  },
+  {
+   "doc": "PC001",
+   "publisher": "Bain & Company",
+   "title": "Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)",
+   "published": "2026-02-22",
+   "url": "https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/",
+   "id": "PC001-P5",
+   "kind": "data",
+   "where": "Returns",
+   "text": "Distributions as a share of NAV stayed at about 14%, a level last seen in 2008-09."
+  },
+  {
+   "doc": "PC001",
+   "publisher": "Bain & Company",
+   "title": "Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)",
+   "published": "2026-02-22",
+   "url": "https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/",
+   "id": "PC001-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Headline growth hides narrow activity: when a client cites 'record deal value', check the deal count."
+  },
+  {
+   "doc": "PC001",
+   "publisher": "Bain & Company",
+   "title": "Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)",
+   "published": "2026-02-22",
+   "url": "https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/",
+   "id": "PC001-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Liquidity is the pressure point: expect LP questions on DPI, secondaries and continuation vehicles."
+  },
+  {
+   "doc": "PC001",
+   "publisher": "Bain & Company",
+   "title": "Private Equity Outlook 2026: Gaining Traction (Global Private Equity Report 2026)",
+   "published": "2026-02-22",
+   "url": "https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/",
+   "id": "PC001-S3",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Pair with McKinsey PC006 for a second view of the same year; the two differ on scope (buyout only vs all PE)."
+  },
+  {
+   "doc": "PC003",
+   "publisher": "Bain & Company / IVCA",
+   "title": "India Private Equity Report 2026",
+   "published": "2026-05-14",
+   "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+   "id": "PC003-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "India moved into a more disciplined phase in 2025: total PE-VC investment fell as large-cap deals slowed, but more, smaller deals were done and exits held up, so the story is selectivity rather than retreat."
+  },
+  {
+   "doc": "PC003",
+   "publisher": "Bain & Company / IVCA",
+   "title": "India Private Equity Report 2026",
+   "published": "2026-05-14",
+   "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+   "id": "PC003-P1",
+   "kind": "data",
+   "where": "Executive summary",
+   "text": "India PE-VC investment fell about 17% to roughly $36 billion in 2025."
+  },
+  {
+   "doc": "PC003",
+   "publisher": "Bain & Company / IVCA",
+   "title": "India Private Equity Report 2026",
+   "published": "2026-05-14",
+   "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+   "id": "PC003-P2",
+   "kind": "data",
+   "where": "Executive summary",
+   "text": "India deal volume rose about 10% in 2025 while average deal size fell about 25%."
+  },
+  {
+   "doc": "PC003",
+   "publisher": "Bain & Company / IVCA",
+   "title": "India Private Equity Report 2026",
+   "published": "2026-05-14",
+   "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+   "id": "PC003-P3",
+   "kind": "data",
+   "where": "Executive summary",
+   "text": "India exits rose a modest 3% to about $34 billion in 2025, with public markets still the largest exit route."
+  },
+  {
+   "doc": "PC003",
+   "publisher": "Bain & Company / IVCA",
+   "title": "India Private Equity Report 2026",
+   "published": "2026-05-14",
+   "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+   "id": "PC003-P4",
+   "kind": "data",
+   "where": "Executive summary",
+   "text": "Consumer/retail and manufacturing/industrial deals gained momentum in India, while IT/ITeS and healthcare slowed."
+  },
+  {
+   "doc": "PC003",
+   "publisher": "Bain & Company / IVCA",
+   "title": "India Private Equity Report 2026",
+   "published": "2026-05-14",
+   "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+   "id": "PC003-P5",
+   "kind": "data",
+   "where": "Executive summary",
+   "text": "Bain and IVCA describe India fundraising as robust and the outlook as cautiously optimistic, without figures on the summary page."
+  },
+  {
+   "doc": "PC003",
+   "publisher": "Bain & Company / IVCA",
+   "title": "India Private Equity Report 2026",
+   "published": "2026-05-14",
+   "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+   "id": "PC003-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "For India mandates, lead with deal discipline and exit routes, not headline capital."
+  },
+  {
+   "doc": "PC003",
+   "publisher": "Bain & Company / IVCA",
+   "title": "India Private Equity Report 2026",
+   "published": "2026-05-14",
+   "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+   "id": "PC003-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Sector rotation toward consumer and manufacturing is a good angle for proposals on Indian mid-market assets."
+  },
+  {
+   "doc": "PC003",
+   "publisher": "Bain & Company / IVCA",
+   "title": "India Private Equity Report 2026",
+   "published": "2026-05-14",
+   "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+   "id": "PC003-S3",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Monthly data from EY-IVCA (PC021) updates this annual view."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "2025 brought a strong rebound in buyouts, exits and IPOs, but longer holds, ageing dry powder and weak distributions mean future returns must come from operations rather than multiple expansion and cheap leverage."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-P1",
+   "kind": "data",
+   "where": "Fundraisers, Exhibit 8",
+   "text": "Closed-end private equity fundraising fell 17% to about $616 billion in 2025."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-P2",
+   "kind": "data",
+   "where": "Entries, Exhibit 1",
+   "text": "Buyout and growth deals above $500 million rose 44% to $1.1 trillion in 2025."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-P3",
+   "kind": "data",
+   "where": "More technical, demanding terrain, Exhibit 3",
+   "text": "The median buyout purchase multiple rose from 11.3x EBITDA in 2024 to 11.8x in 2025."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-P4",
+   "kind": "data",
+   "where": "Exits, Exhibit 5",
+   "text": "Private equity exit value rose 41% to $1.3 trillion in 2025."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-P5",
+   "kind": "data",
+   "where": "More technical, demanding terrain",
+   "text": "Top-quartile global buyout returns averaged 8% in 2025, against 18% for the S&P 500 and 22% for MSCI World."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-P6",
+   "kind": "data",
+   "where": "Different equipment needed going forward",
+   "text": "DPI was 6% in the 12 months to June 2025, against a 2015-19 average of 16%."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-P7",
+   "kind": "data",
+   "where": "Exits",
+   "text": "52% of buyout-backed portfolio companies had been held for four years or longer in 2025."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "The public-market gap (8% vs 18%) is the uncomfortable number LPs will raise; have the dispersion data (BCG PC016) ready."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Entry multiples rose while DPI fell: value-creation plans, not leverage, carry the case."
+  },
+  {
+   "doc": "PC006",
+   "publisher": "McKinsey & Company",
+   "title": "Private equity: Clearer view, tougher terrain (Global Private Markets Report 2026)",
+   "published": "2026-02-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-equity",
+   "id": "PC006-S3",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Use with the credit (PC007), infrastructure (PC008) and real estate (PC009) chapters for a full private-markets view."
+  },
+  {
+   "doc": "PC007",
+   "publisher": "McKinsey & Company",
+   "title": "Private credit in 2025: A maturing industry navigates change (GPMR 2026)",
+   "published": "2026-06-09",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-credit",
+   "id": "PC007-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "Private credit is turning from a simple leveraged-lending market into a broader set of strategies and vehicles; growth slowed and spreads tightened in 2025, so managers are moving from fast deployment to careful underwriting."
+  },
+  {
+   "doc": "PC007",
+   "publisher": "McKinsey & Company",
+   "title": "Private credit in 2025: A maturing industry navigates change (GPMR 2026)",
+   "published": "2026-06-09",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-credit",
+   "id": "PC007-P1",
+   "kind": "data",
+   "where": "Dealmaking retrenches",
+   "text": "US direct lending volume fell about 10% in 2025 and deal count fell about 16%."
+  },
+  {
+   "doc": "PC007",
+   "publisher": "McKinsey & Company",
+   "title": "Private credit in 2025: A maturing industry navigates change (GPMR 2026)",
+   "published": "2026-06-09",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-credit",
+   "id": "PC007-P2",
+   "kind": "data",
+   "where": "Competition intensifies, Exhibit 2",
+   "text": "Global new-issue direct loan median spreads fell to 544 basis points at end-2025 from 596 at end-2024."
+  },
+  {
+   "doc": "PC007",
+   "publisher": "McKinsey & Company",
+   "title": "Private credit in 2025: A maturing industry navigates change (GPMR 2026)",
+   "published": "2026-06-09",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-credit",
+   "id": "PC007-P3",
+   "kind": "data",
+   "where": "Fundraisers, Exhibit 3",
+   "text": "Closed-end private credit fundraising fell 16% to about $165 billion in 2025."
+  },
+  {
+   "doc": "PC007",
+   "publisher": "McKinsey & Company",
+   "title": "Private credit in 2025: A maturing industry navigates change (GPMR 2026)",
+   "published": "2026-06-09",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-credit",
+   "id": "PC007-P4",
+   "kind": "data",
+   "where": "Performance held steady",
+   "text": "Pooled net IRR for private credit was 8.5% in 2025, up from 7.0% in 2024."
+  },
+  {
+   "doc": "PC007",
+   "publisher": "McKinsey & Company",
+   "title": "Private credit in 2025: A maturing industry navigates change (GPMR 2026)",
+   "published": "2026-06-09",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-credit",
+   "id": "PC007-P5",
+   "kind": "data",
+   "where": "Wealth channel and intermittent-liquidity vehicles",
+   "text": "BDC redemptions averaged 4.5% of NAV in Q4 2025, based on Fitch Ratings analysis."
+  },
+  {
+   "doc": "PC007",
+   "publisher": "McKinsey & Company",
+   "title": "Private credit in 2025: A maturing industry navigates change (GPMR 2026)",
+   "published": "2026-06-09",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-credit",
+   "id": "PC007-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Tighter spreads plus slower volume point to margin pressure for lenders: a theme for credit-manager strategy work."
+  },
+  {
+   "doc": "PC007",
+   "publisher": "McKinsey & Company",
+   "title": "Private credit in 2025: A maturing industry navigates change (GPMR 2026)",
+   "published": "2026-06-09",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/private-credit",
+   "id": "PC007-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Wealth-channel redemptions are a live risk for semi-liquid vehicles."
+  },
+  {
+   "doc": "PC008",
+   "publisher": "McKinsey & Company",
+   "title": "Infrastructure: Investing to support global growth (GPMR 2026)",
+   "published": "2026-03-23",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/infrastructure",
+   "id": "PC008-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "Private capital is filling a widening infrastructure gap: fundraising and deployment hit records in 2025, but longer holds and the lowest DPI on record mean managers must create value operationally."
+  },
+  {
+   "doc": "PC008",
+   "publisher": "McKinsey & Company",
+   "title": "Infrastructure: Investing to support global growth (GPMR 2026)",
+   "published": "2026-03-23",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/infrastructure",
+   "id": "PC008-P1",
+   "kind": "data",
+   "where": "The world's $106 trillion infrastructure need",
+   "text": "Global infrastructure needs total about $106 trillion of cumulative investment through 2040."
+  },
+  {
+   "doc": "PC008",
+   "publisher": "McKinsey & Company",
+   "title": "Infrastructure: Investing to support global growth (GPMR 2026)",
+   "published": "2026-03-23",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/infrastructure",
+   "id": "PC008-P2",
+   "kind": "data",
+   "where": "2025: The surge of private capital",
+   "text": "Closed-end infrastructure fundraising reached nearly $200 billion in 2025, above the previous high of $180 billion in 2022."
+  },
+  {
+   "doc": "PC008",
+   "publisher": "McKinsey & Company",
+   "title": "Infrastructure: Investing to support global growth (GPMR 2026)",
+   "published": "2026-03-23",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/infrastructure",
+   "id": "PC008-P3",
+   "kind": "data",
+   "where": "LPs increase allocations",
+   "text": "51% of about 300 surveyed LPs plan to raise infrastructure allocations over three years, ahead of buyout (35%) and real estate (30%)."
+  },
+  {
+   "doc": "PC008",
+   "publisher": "McKinsey & Company",
+   "title": "Infrastructure: Investing to support global growth (GPMR 2026)",
+   "published": "2026-03-23",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/infrastructure",
+   "id": "PC008-P4",
+   "kind": "data",
+   "where": "Dry powder moderates",
+   "text": "Infrastructure dry powder fell to 23% of AUM by mid-2025, nearly half the prior decade's highs."
+  },
+  {
+   "doc": "PC008",
+   "publisher": "McKinsey & Company",
+   "title": "Infrastructure: Investing to support global growth (GPMR 2026)",
+   "published": "2026-03-23",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/infrastructure",
+   "id": "PC008-P5",
+   "kind": "data",
+   "where": "Capital investment for the long term, Exhibit 9",
+   "text": "Five-year infrastructure DPI fell to about 13%, from a median of about 40% in the mid-2010s."
+  },
+  {
+   "doc": "PC008",
+   "publisher": "McKinsey & Company",
+   "title": "Infrastructure: Investing to support global growth (GPMR 2026)",
+   "published": "2026-03-23",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/infrastructure",
+   "id": "PC008-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Infrastructure is the asset class LPs most want more of: useful for fundraising strategy work."
+  },
+  {
+   "doc": "PC008",
+   "publisher": "McKinsey & Company",
+   "title": "Infrastructure: Investing to support global growth (GPMR 2026)",
+   "published": "2026-03-23",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/infrastructure",
+   "id": "PC008-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "The DPI drop matters for core infrastructure, which was sold to LPs on steady cash yield."
+  },
+  {
+   "doc": "PC009",
+   "publisher": "McKinsey & Company",
+   "title": "Real estate builds on new terrain (GPMR 2026)",
+   "published": "2026-03-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/real-estate",
+   "id": "PC009-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "Real estate is not returning to its old normal: returns that came from falling cap rates now depend on asset selection, capital structure and scale, with activity recovering in pockets such as data centres."
+  },
+  {
+   "doc": "PC009",
+   "publisher": "McKinsey & Company",
+   "title": "Real estate builds on new terrain (GPMR 2026)",
+   "published": "2026-03-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/real-estate",
+   "id": "PC009-P1",
+   "kind": "data",
+   "where": "A look at 2025, Exhibit 1",
+   "text": "Global real estate deal value rose about 12% to $873 billion in 2025, with transaction count broadly flat."
+  },
+  {
+   "doc": "PC009",
+   "publisher": "McKinsey & Company",
+   "title": "Real estate builds on new terrain (GPMR 2026)",
+   "published": "2026-03-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/real-estate",
+   "id": "PC009-P2",
+   "kind": "data",
+   "where": "A look at 2025, Exhibit 1",
+   "text": "Data centre deal volumes rose 37% in 2025."
+  },
+  {
+   "doc": "PC009",
+   "publisher": "McKinsey & Company",
+   "title": "Real estate builds on new terrain (GPMR 2026)",
+   "published": "2026-03-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/real-estate",
+   "id": "PC009-P3",
+   "kind": "data",
+   "where": "A look at 2025, Exhibit 2",
+   "text": "Closed-end real estate fundraising rose about 16% to $146 billion in 2025, still about 50% below pre-pandemic peaks."
+  },
+  {
+   "doc": "PC009",
+   "publisher": "McKinsey & Company",
+   "title": "Real estate builds on new terrain (GPMR 2026)",
+   "published": "2026-03-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/real-estate",
+   "id": "PC009-P4",
+   "kind": "data",
+   "where": "Investment: Shifting from market selection to asset selection",
+   "text": "Asset selection explained about 70% of real estate performance differences in 2025."
+  },
+  {
+   "doc": "PC009",
+   "publisher": "McKinsey & Company",
+   "title": "Real estate builds on new terrain (GPMR 2026)",
+   "published": "2026-03-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/real-estate",
+   "id": "PC009-P5",
+   "kind": "data",
+   "where": "AI: Accelerating from pilot to production",
+   "text": "Agentic AI could create $430 billion to $550 billion of value a year across real estate, construction and development."
+  },
+  {
+   "doc": "PC009",
+   "publisher": "McKinsey & Company",
+   "title": "Real estate builds on new terrain (GPMR 2026)",
+   "published": "2026-03-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/real-estate",
+   "id": "PC009-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Data centres link real estate, infrastructure and AI themes: tag across all three when capturing deal decks."
+  },
+  {
+   "doc": "PC009",
+   "publisher": "McKinsey & Company",
+   "title": "Real estate builds on new terrain (GPMR 2026)",
+   "published": "2026-03-10",
+   "url": "https://www.mckinsey.com/industries/private-capital/our-insights/global-private-markets-report/real-estate",
+   "id": "PC009-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "The asset-selection finding supports operating-partner and underwriting propositions."
+  },
+  {
+   "doc": "PC010",
+   "publisher": "Oliver Wyman",
+   "title": "Private capital's push for bigger and better M&A deals",
+   "published": "2026-06-07",
+   "url": "https://www.oliverwyman.com/en/insights/race-for-scale-in-private-markets/",
+   "id": "PC010-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "Scale and multi-strategy breadth increasingly decide which managers win capital, so private markets are consolidating and M&A between managers is becoming the quickest way to build a broad platform."
+  },
+  {
+   "doc": "PC010",
+   "publisher": "Oliver Wyman",
+   "title": "Private capital's push for bigger and better M&A deals",
+   "published": "2026-06-07",
+   "url": "https://www.oliverwyman.com/en/insights/race-for-scale-in-private-markets/",
+   "id": "PC010-P1",
+   "kind": "data",
+   "where": "Key takeaways; Private market consolidation is reshaping the competitive landscape",
+   "text": "Managers with more than $10 billion of AUM have steadily gained share of global fundraising over two decades."
+  },
+  {
+   "doc": "PC010",
+   "publisher": "Oliver Wyman",
+   "title": "Private capital's push for bigger and better M&A deals",
+   "published": "2026-06-07",
+   "url": "https://www.oliverwyman.com/en/insights/race-for-scale-in-private-markets/",
+   "id": "PC010-P2",
+   "kind": "data",
+   "where": "Key takeaways",
+   "text": "Oliver Wyman expects private-market AUM to grow about 12% a year over five years, against about 8% for liquid asset classes."
+  },
+  {
+   "doc": "PC010",
+   "publisher": "Oliver Wyman",
+   "title": "Private capital's push for bigger and better M&A deals",
+   "published": "2026-06-07",
+   "url": "https://www.oliverwyman.com/en/insights/race-for-scale-in-private-markets/",
+   "id": "PC010-P3",
+   "kind": "data",
+   "where": "Exhibit 1",
+   "text": "Oliver Wyman counts an active product as a strategy that raised more than $100 million in the past five years."
+  },
+  {
+   "doc": "PC010",
+   "publisher": "Oliver Wyman",
+   "title": "Private capital's push for bigger and better M&A deals",
+   "published": "2026-06-07",
+   "url": "https://www.oliverwyman.com/en/insights/race-for-scale-in-private-markets/",
+   "id": "PC010-P4",
+   "kind": "data",
+   "where": "Key takeaways",
+   "text": "Oliver Wyman argues manager M&A drives revenue growth, margin expansion and multiple expansion, without giving figures."
+  },
+  {
+   "doc": "PC010",
+   "publisher": "Oliver Wyman",
+   "title": "Private capital's push for bigger and better M&A deals",
+   "published": "2026-06-07",
+   "url": "https://www.oliverwyman.com/en/insights/race-for-scale-in-private-markets/",
+   "id": "PC010-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Core Oliver Wyman point of view for GP-strategy work: know it before any interview or client meeting."
+  },
+  {
+   "doc": "PC010",
+   "publisher": "Oliver Wyman",
+   "title": "Private capital's push for bigger and better M&A deals",
+   "published": "2026-06-07",
+   "url": "https://www.oliverwyman.com/en/insights/race-for-scale-in-private-markets/",
+   "id": "PC010-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Exhibit values are images, so capture them by hand when the PDF is filed."
+  },
+  {
+   "doc": "PC016",
+   "publisher": "BCG",
+   "title": "Private Equity's Advantage Is Shifting, Not Shrinking",
+   "published": "2026-01-14",
+   "url": "https://www.bcg.com/publications/2026/private-equitys-advantage-is-shifting-not-shrinking",
+   "id": "PC016-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "Private equity keeps a structural edge, but with rate and multiple tailwinds fading, operating skill becomes visible and measurable, so LPs can back repeatable operators and GPs must prove their value creation."
+  },
+  {
+   "doc": "PC016",
+   "publisher": "BCG",
+   "title": "Private Equity's Advantage Is Shifting, Not Shrinking",
+   "published": "2026-01-14",
+   "url": "https://www.bcg.com/publications/2026/private-equitys-advantage-is-shifting-not-shrinking",
+   "id": "PC016-P1",
+   "kind": "data",
+   "where": "Why PE still merits a central role in portfolio construction",
+   "text": "For 2013-2018 vintages, top-quartile managers had about 45% odds of repeating top-quartile performance and about 80% odds of staying in the top half."
+  },
+  {
+   "doc": "PC016",
+   "publisher": "BCG",
+   "title": "Private Equity's Advantage Is Shifting, Not Shrinking",
+   "published": "2026-01-14",
+   "url": "https://www.bcg.com/publications/2026/private-equitys-advantage-is-shifting-not-shrinking",
+   "id": "PC016-P2",
+   "kind": "data",
+   "where": "Why PE still merits a central role in portfolio construction",
+   "text": "From 2003 to 2022, top-quartile funds beat bottom-quartile funds by about 13 points of annual IRR (20.7% vs 7.5%)."
+  },
+  {
+   "doc": "PC016",
+   "publisher": "BCG",
+   "title": "Private Equity's Advantage Is Shifting, Not Shrinking",
+   "published": "2026-01-14",
+   "url": "https://www.bcg.com/publications/2026/private-equitys-advantage-is-shifting-not-shrinking",
+   "id": "PC016-P3",
+   "kind": "data",
+   "where": "Steady PE allocation preserves diversification and returns potential",
+   "text": "Skipping the three worst vintages of the past 20 years would have added only 0.8 percentage points of return versus steady investing."
+  },
+  {
+   "doc": "PC016",
+   "publisher": "BCG",
+   "title": "Private Equity's Advantage Is Shifting, Not Shrinking",
+   "published": "2026-01-14",
+   "url": "https://www.bcg.com/publications/2026/private-equitys-advantage-is-shifting-not-shrinking",
+   "id": "PC016-P4",
+   "kind": "data",
+   "where": "PE-backed firms may be positioned to capitalize on AI faster",
+   "text": "Every extra $10 million of EBITDA can add about $100 million to $120 million of equity value at exit."
+  },
+  {
+   "doc": "PC016",
+   "publisher": "BCG",
+   "title": "Private Equity's Advantage Is Shifting, Not Shrinking",
+   "published": "2026-01-14",
+   "url": "https://www.bcg.com/publications/2026/private-equitys-advantage-is-shifting-not-shrinking",
+   "id": "PC016-P5",
+   "kind": "data",
+   "where": "What investors and managers should do now",
+   "text": "Specialised funds deliver returns about 200 basis points higher than generalist funds."
+  },
+  {
+   "doc": "PC016",
+   "publisher": "BCG",
+   "title": "Private Equity's Advantage Is Shifting, Not Shrinking",
+   "published": "2026-01-14",
+   "url": "https://www.bcg.com/publications/2026/private-equitys-advantage-is-shifting-not-shrinking",
+   "id": "PC016-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Persistence data answers the 'why not just buy the index' question in LP conversations."
+  },
+  {
+   "doc": "PC016",
+   "publisher": "BCG",
+   "title": "Private Equity's Advantage Is Shifting, Not Shrinking",
+   "published": "2026-01-14",
+   "url": "https://www.bcg.com/publications/2026/private-equitys-advantage-is-shifting-not-shrinking",
+   "id": "PC016-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "The specialist premium supports sector-focused fund strategies."
+  },
+  {
+   "doc": "PC021",
+   "publisher": "EY India / IVCA",
+   "title": "PE/VC roundup October 2026 (EY-IVCA)",
+   "published": "2026-11-24",
+   "url": "https://www.ey.com/en_in/industries/private-equity/pe-vc-monthly-roundup",
+   "id": "PC021-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "Indian PE/VC investment jumped in October 2026 on a few large deals, but exits fell to their weakest month since July 2022, so headline investment overstates broad market health."
+  },
+  {
+   "doc": "PC021",
+   "publisher": "EY India / IVCA",
+   "title": "PE/VC roundup October 2026 (EY-IVCA)",
+   "published": "2026-11-24",
+   "url": "https://www.ey.com/en_in/industries/private-equity/pe-vc-monthly-roundup",
+   "id": "PC021-P1",
+   "kind": "data",
+   "where": "Investments",
+   "text": "India PE/VC investment reached $8.7 billion across 123 deals in October 2026."
+  },
+  {
+   "doc": "PC021",
+   "publisher": "EY India / IVCA",
+   "title": "PE/VC roundup October 2026 (EY-IVCA)",
+   "published": "2026-11-24",
+   "url": "https://www.ey.com/en_in/industries/private-equity/pe-vc-monthly-roundup",
+   "id": "PC021-P2",
+   "kind": "data",
+   "where": "Investments",
+   "text": "Large deals made up 84% of India's October 2026 PE/VC investment, and buyouts totalled $6.0 billion."
+  },
+  {
+   "doc": "PC021",
+   "publisher": "EY India / IVCA",
+   "title": "PE/VC roundup October 2026 (EY-IVCA)",
+   "published": "2026-11-24",
+   "url": "https://www.ey.com/en_in/industries/private-equity/pe-vc-monthly-roundup",
+   "id": "PC021-P3",
+   "kind": "data",
+   "where": "Exits",
+   "text": "India exits were $544 million across 21 deals in October 2026, the weakest month since July 2022."
+  },
+  {
+   "doc": "PC021",
+   "publisher": "EY India / IVCA",
+   "title": "PE/VC roundup October 2026 (EY-IVCA)",
+   "published": "2026-11-24",
+   "url": "https://www.ey.com/en_in/industries/private-equity/pe-vc-monthly-roundup",
+   "id": "PC021-P4",
+   "kind": "data",
+   "where": "Fundraise",
+   "text": "India fundraising was $1.9 billion across nine funds in October 2026."
+  },
+  {
+   "doc": "PC021",
+   "publisher": "EY India / IVCA",
+   "title": "PE/VC roundup October 2026 (EY-IVCA)",
+   "published": "2026-11-24",
+   "url": "https://www.ey.com/en_in/industries/private-equity/pe-vc-monthly-roundup",
+   "id": "PC021-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Monthly data is lumpy: one or two deals swing the total, so quote trailing averages in client material."
+  },
+  {
+   "doc": "PC021",
+   "publisher": "EY India / IVCA",
+   "title": "PE/VC roundup October 2026 (EY-IVCA)",
+   "published": "2026-11-24",
+   "url": "https://www.ey.com/en_in/industries/private-equity/pe-vc-monthly-roundup",
+   "id": "PC021-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Use to refresh the annual Bain-IVCA view (PC003)."
+  },
+  {
+   "doc": "PC022",
+   "publisher": "PwC",
+   "title": "Global M&A trends in private equity and principal investors: 2026 outlook",
+   "published": "2026-01-27",
+   "url": "https://www.pwc.com/gx/en/services/deals/trends/2026/private-equity.html",
+   "id": "PC022-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "PE dealmaking is recovering through fewer, larger, higher-conviction deals while the backlog of unsold companies grows, and AI now shapes both what sponsors buy and how they run deals."
+  },
+  {
+   "doc": "PC022",
+   "publisher": "PwC",
+   "title": "Global M&A trends in private equity and principal investors: 2026 outlook",
+   "published": "2026-01-27",
+   "url": "https://www.pwc.com/gx/en/services/deals/trends/2026/private-equity.html",
+   "id": "PC022-P1",
+   "kind": "data",
+   "where": "Fewer but larger M&A transactions define the next phase",
+   "text": "Global private equity deal value reached almost $2 trillion in 2025, up from about $1.6 trillion in 2024."
+  },
+  {
+   "doc": "PC022",
+   "publisher": "PwC",
+   "title": "Global M&A trends in private equity and principal investors: 2026 outlook",
+   "published": "2026-01-27",
+   "url": "https://www.pwc.com/gx/en/services/deals/trends/2026/private-equity.html",
+   "id": "PC022-P2",
+   "kind": "data",
+   "where": "Fewer but larger M&A transactions define the next phase",
+   "text": "The number of private equity deals fell to about 34,300 in 2025 from about 36,500."
+  },
+  {
+   "doc": "PC022",
+   "publisher": "PwC",
+   "title": "Global M&A trends in private equity and principal investors: 2026 outlook",
+   "published": "2026-01-27",
+   "url": "https://www.pwc.com/gx/en/services/deals/trends/2026/private-equity.html",
+   "id": "PC022-P3",
+   "kind": "data",
+   "where": "Secondary markets are easing exit pressure, but not eliminating it",
+   "text": "The global inventory of PE-backed companies rose to about 32,500 from 29,400 a year earlier."
+  },
+  {
+   "doc": "PC022",
+   "publisher": "PwC",
+   "title": "Global M&A trends in private equity and principal investors: 2026 outlook",
+   "published": "2026-01-27",
+   "url": "https://www.pwc.com/gx/en/services/deals/trends/2026/private-equity.html",
+   "id": "PC022-P4",
+   "kind": "data",
+   "where": "In fundraising, size matters",
+   "text": "Institutional fundraising commitments fell 3.8% from $724 billion in 2024 to just under $700 billion in 2025."
+  },
+  {
+   "doc": "PC022",
+   "publisher": "PwC",
+   "title": "Global M&A trends in private equity and principal investors: 2026 outlook",
+   "published": "2026-01-27",
+   "url": "https://www.pwc.com/gx/en/services/deals/trends/2026/private-equity.html",
+   "id": "PC022-P5",
+   "kind": "data",
+   "where": "AI comes to the fore",
+   "text": "PwC estimates $5 trillion to $8 trillion of AI-related capex will be needed by 2030."
+  },
+  {
+   "doc": "PC022",
+   "publisher": "PwC",
+   "title": "Global M&A trends in private equity and principal investors: 2026 outlook",
+   "published": "2026-01-27",
+   "url": "https://www.pwc.com/gx/en/services/deals/trends/2026/private-equity.html",
+   "id": "PC022-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "PwC's deal value (almost $2tn) is wider in scope than Bain's buyout figure ($904bn): always say which definition you quote."
+  },
+  {
+   "doc": "PC022",
+   "publisher": "PwC",
+   "title": "Global M&A trends in private equity and principal investors: 2026 outlook",
+   "published": "2026-01-27",
+   "url": "https://www.pwc.com/gx/en/services/deals/trends/2026/private-equity.html",
+   "id": "PC022-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "The 32,500-company backlog is a ready number for exit and secondaries discussions."
+  },
+  {
+   "doc": "PC025",
+   "publisher": "KPMG US",
+   "title": "Q3'26 Pulse of Private Equity: U.S. and global investment trends",
+   "published": "2026-10-30",
+   "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.htm",
+   "id": "PC025-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "PE activity to Q3 2026 is selective but strong, concentrated in AI infrastructure, energy and industrial supply chains, while weak exits and the lowest US fundraising since 2020 make liquidity the central problem."
+  },
+  {
+   "doc": "PC025",
+   "publisher": "KPMG US",
+   "title": "Q3'26 Pulse of Private Equity: U.S. and global investment trends",
+   "published": "2026-10-30",
+   "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.htm",
+   "id": "PC025-P1",
+   "kind": "data",
+   "where": "U.S. insights",
+   "text": "US private equity deal value was $793.4 billion across 6,223 deals by Q3 2026."
+  },
+  {
+   "doc": "PC025",
+   "publisher": "KPMG US",
+   "title": "Q3'26 Pulse of Private Equity: U.S. and global investment trends",
+   "published": "2026-10-30",
+   "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.htm",
+   "id": "PC025-P2",
+   "kind": "data",
+   "where": "Global insights",
+   "text": "Global private equity investment reached $1.5 trillion across 14,650 deals by the end of Q3 2026."
+  },
+  {
+   "doc": "PC025",
+   "publisher": "KPMG US",
+   "title": "Q3'26 Pulse of Private Equity: U.S. and global investment trends",
+   "published": "2026-10-30",
+   "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.htm",
+   "id": "PC025-P3",
+   "kind": "data",
+   "where": "Exit environment remains challenging and highly selective",
+   "text": "US private equity exits totalled $399.4 billion across 842 transactions by Q3 2026."
+  },
+  {
+   "doc": "PC025",
+   "publisher": "KPMG US",
+   "title": "Q3'26 Pulse of Private Equity: U.S. and global investment trends",
+   "published": "2026-10-30",
+   "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.htm",
+   "id": "PC025-P4",
+   "kind": "data",
+   "where": "PE fundraising at lowest level since 2020",
+   "text": "US private equity fundraising was $221.4 billion across 350 funds, the lowest level since 2020."
+  },
+  {
+   "doc": "PC025",
+   "publisher": "KPMG US",
+   "title": "Q3'26 Pulse of Private Equity: U.S. and global investment trends",
+   "published": "2026-10-30",
+   "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.htm",
+   "id": "PC025-P5",
+   "kind": "data",
+   "where": "PE fundraising at lowest level since 2020",
+   "text": "US funds above $1 billion raised $185.1 billion across 54 vehicles, most of the total."
+  },
+  {
+   "doc": "PC025",
+   "publisher": "KPMG US",
+   "title": "Q3'26 Pulse of Private Equity: U.S. and global investment trends",
+   "published": "2026-10-30",
+   "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.htm",
+   "id": "PC025-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Megafunds took over 80% of US fundraising: evidence for the GP-consolidation theme (PC010)."
+  },
+  {
+   "doc": "PC025",
+   "publisher": "KPMG US",
+   "title": "Q3'26 Pulse of Private Equity: U.S. and global investment trends",
+   "published": "2026-10-30",
+   "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.htm",
+   "id": "PC025-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Year-to-date figures: check the period before comparing with full-year reports."
+  },
+  {
+   "doc": "PC028",
+   "publisher": "Lazard",
+   "title": "Lazard Interim 2026 Secondary Market Report",
+   "published": "2026-08-13",
+   "url": "https://www.lazard.com/research-insights/financial-advisory/lazard-interim-2026-secondary-market-report/",
+   "id": "PC028-T",
+   "kind": "takeaway",
+   "where": "Key takeaway (brief)",
+   "text": "Secondaries set another first-half record in 2026 as GPs and LPs used them for liquidity; Lazard expects $275bn for the year, with buyers underwriting software assets more strictly and continuation vehicles spreading beyond technology."
+  },
+  {
+   "doc": "PC028",
+   "publisher": "Lazard",
+   "title": "Lazard Interim 2026 Secondary Market Report",
+   "published": "2026-08-13",
+   "url": "https://www.lazard.com/research-insights/financial-advisory/lazard-interim-2026-secondary-market-report/",
+   "id": "PC028-P1",
+   "kind": "data",
+   "where": "Introduction",
+   "text": "Secondary market volume was about $124 billion in H1 2026, up about 28% and a first-half record."
+  },
+  {
+   "doc": "PC028",
+   "publisher": "Lazard",
+   "title": "Lazard Interim 2026 Secondary Market Report",
+   "published": "2026-08-13",
+   "url": "https://www.lazard.com/research-insights/financial-advisory/lazard-interim-2026-secondary-market-report/",
+   "id": "PC028-P2",
+   "kind": "data",
+   "where": "Introduction",
+   "text": "GP-led secondaries were $61 billion and LP-led transactions $63 billion in H1 2026."
+  },
+  {
+   "doc": "PC028",
+   "publisher": "Lazard",
+   "title": "Lazard Interim 2026 Secondary Market Report",
+   "published": "2026-08-13",
+   "url": "https://www.lazard.com/research-insights/financial-advisory/lazard-interim-2026-secondary-market-report/",
+   "id": "PC028-P3",
+   "kind": "data",
+   "where": "Introduction",
+   "text": "Lazard forecasts $275 billion of secondary volume for full-year 2026."
+  },
+  {
+   "doc": "PC028",
+   "publisher": "Lazard",
+   "title": "Lazard Interim 2026 Secondary Market Report",
+   "published": "2026-08-13",
+   "url": "https://www.lazard.com/research-insights/financial-advisory/lazard-interim-2026-secondary-market-report/",
+   "id": "PC028-P4",
+   "kind": "data",
+   "where": "Introduction",
+   "text": "$77 billion is earmarked for GP-led deals in H2 2026, more than the whole first-half GP-led market."
+  },
+  {
+   "doc": "PC028",
+   "publisher": "Lazard",
+   "title": "Lazard Interim 2026 Secondary Market Report",
+   "published": "2026-08-13",
+   "url": "https://www.lazard.com/research-insights/financial-advisory/lazard-interim-2026-secondary-market-report/",
+   "id": "PC028-P5",
+   "kind": "data",
+   "where": "Our key findings",
+   "text": "Continuation vehicle issuance is spreading beyond technology into healthcare, industrials and services."
+  },
+  {
+   "doc": "PC028",
+   "publisher": "Lazard",
+   "title": "Lazard Interim 2026 Secondary Market Report",
+   "published": "2026-08-13",
+   "url": "https://www.lazard.com/research-insights/financial-advisory/lazard-interim-2026-secondary-market-report/",
+   "id": "PC028-S1",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Secondaries are now a main liquidity route, not a niche: relevant to every LP and GP liquidity question."
+  },
+  {
+   "doc": "PC028",
+   "publisher": "Lazard",
+   "title": "Lazard Interim 2026 Secondary Market Report",
+   "published": "2026-08-13",
+   "url": "https://www.lazard.com/research-insights/financial-advisory/lazard-interim-2026-secondary-market-report/",
+   "id": "PC028-S2",
+   "kind": "so_what",
+   "where": "So what (analyst note)",
+   "text": "Secondary buyers are underwriting software assets more strictly: flag for tech-heavy portfolios."
+  }
+ ],
+ "taxonomy": {
+  "fields": {
+   "asset_class": {
+    "multi": false,
+    "values": {
+     "Buyout": {
+      "definition": "Control investments in mature companies, usually leveraged.",
+      "examples": [
+       "Bain Global PE Report",
+       "PitchBook US PE Breakdown"
+      ],
+      "keywords": [
+       "buyout",
+       "leveraged",
+       "lbo",
+       "sponsor",
+       "take-private",
+       "private equity"
+      ]
+     },
+     "Growth & VC": {
+      "definition": "Minority or early-stage equity in high-growth companies.",
+      "examples": [
+       "Bain India VC Report",
+       "EY-IVCA PE/VC roundup"
+      ],
+      "keywords": [
+       "venture",
+       "growth capital",
+       "startup",
+       "seed",
+       "series",
+       "vc"
+      ]
+     },
+     "Private credit": {
+      "definition": "Non-bank lending: direct lending, mezzanine, asset-based finance, BDCs.",
+      "examples": [
+       "McKinsey GPMR private credit chapter",
+       "Ropes & Gray NAV loan alerts"
+      ],
+      "keywords": [
+       "private credit",
+       "direct lending",
+       "spreads",
+       "bdc",
+       "lender",
+       "loan",
+       "asset-based"
+      ]
+     },
+     "Infrastructure": {
+      "definition": "Long-life physical assets with contracted or regulated cash flows: energy, transport, digital.",
+      "examples": [
+       "McKinsey GPMR infrastructure chapter",
+       "Infra fund LP surveys"
+      ],
+      "keywords": [
+       "infrastructure",
+       "energy transition",
+       "utilities",
+       "transport",
+       "digital infrastructure",
+       "data centres"
+      ]
+     },
+     "Real estate": {
+      "definition": "Private equity and debt in property, including data centres and logistics.",
+      "examples": [
+       "McKinsey GPMR real estate chapter",
+       "Property fund outlooks"
+      ],
+      "keywords": [
+       "real estate",
+       "property",
+       "cap rate",
+       "office",
+       "logistics",
+       "residential"
+      ]
+     },
+     "Secondaries": {
+      "definition": "Trading existing fund interests (LP-led) or portfolios via GP-led deals and continuation vehicles.",
+      "examples": [
+       "Lazard Secondary Market Report",
+       "Jefferies Global Secondary Market Review"
+      ],
+      "keywords": [
+       "secondary",
+       "secondaries",
+       "continuation vehicle",
+       "gp-led",
+       "lp-led",
+       "nav"
+      ]
+     },
+     "Multi-asset": {
+      "definition": "Covers several private asset classes with no single focus.",
+      "examples": [
+       "BCG Global Principal Investors Report",
+       "Hamilton Lane Market Overview"
+      ],
+      "keywords": [
+       "private markets",
+       "alternatives",
+       "asset management",
+       "multi-strategy"
+      ]
+     }
+    }
+   },
+   "lifecycle": {
+    "multi": true,
+    "values": {
+     "Fundraising": {
+      "definition": "Capital raised by funds, LP appetite, fund sizes, time to close.",
+      "examples": [
+       "Buyout fundraising fell 16% to $395bn (Bain)",
+       "Closed-end credit fundraising ~$165bn (McKinsey)"
+      ],
+      "keywords": [
+       "fundraising",
+       "fund-raising",
+       "capital raised",
+       "commitments",
+       "lp appetite",
+       "dry powder"
+      ]
+     },
+     "Deals & deployment": {
+      "definition": "New investments: deal value, count, size, multiples, sectors.",
+      "examples": [
+       "Buyout investment $904bn (Bain)",
+       "Median purchase multiple 11.8x (McKinsey)"
+      ],
+      "keywords": [
+       "deal value",
+       "deals",
+       "investment",
+       "deployment",
+       "multiple",
+       "transactions",
+       "dealmaking"
+      ]
+     },
+     "Value creation": {
+      "definition": "How returns are made after entry: operations, pricing, AI, buy-and-build.",
+      "examples": [
+       "BCG on measurable operating skill",
+       "Oliver Wyman on M&A-driven margin expansion"
+      ],
+      "keywords": [
+       "value creation",
+       "operational",
+       "margin",
+       "efficiency",
+       "buy-and-build",
+       "operating skill"
+      ]
+     },
+     "Exits & liquidity": {
+      "definition": "Exits, distributions, DPI, IPOs, continuation vehicles, NAV loans.",
+      "examples": [
+       "Exit value $717bn (Bain)",
+       "DPI 6% vs 16% 2015-19 average (McKinsey)"
+      ],
+      "keywords": [
+       "exit",
+       "exits",
+       "distributions",
+       "dpi",
+       "liquidity",
+       "ipo",
+       "continuation"
+      ]
+     },
+     "Returns & performance": {
+      "definition": "IRR, TVPI, dispersion, persistence, benchmarks vs public markets.",
+      "examples": [
+       "Top-quartile buyout returns 8% vs S&P 500 18% (McKinsey)",
+       "Top vs bottom quartile 20.7% vs 7.5% IRR (BCG)"
+      ],
+      "keywords": [
+       "returns",
+       "irr",
+       "performance",
+       "quartile",
+       "tvpi",
+       "benchmark"
+      ]
+     },
+     "GP strategy": {
+      "definition": "Manager business models: scale, consolidation, wealth channel, specialisation.",
+      "examples": [
+       "Oliver Wyman on GP M&A",
+       "PwC on megafunds"
+      ],
+      "keywords": [
+       "gp",
+       "manager",
+       "consolidation",
+       "scale",
+       "platform",
+       "wealth",
+       "retail",
+       "evergreen",
+       "specialised"
+      ]
+     }
+    }
+   },
+   "region": {
+    "multi": false,
+    "values": {
+     "Global": {
+      "definition": "Two or more continents with no single focus.",
+      "examples": [
+       "Bain GPER",
+       "McKinsey GPMR"
+      ],
+      "keywords": [
+       "global",
+       "worldwide"
+      ]
+     },
+     "North America": {
+      "definition": "US and Canada.",
+      "examples": [
+       "KPMG US Pulse",
+       "PitchBook US PE Breakdown"
+      ],
+      "keywords": [
+       "u.s.",
+       "us",
+       "united states",
+       "north america",
+       "canada"
+      ]
+     },
+     "Europe": {
+      "definition": "Continental Europe including the UK when not split out.",
+      "examples": [
+       "Invest Europe activity report",
+       "CMS European PE Study"
+      ],
+      "keywords": [
+       "europe",
+       "european",
+       "eu"
+      ]
+     },
+     "UK": {
+      "definition": "United Kingdom only.",
+      "examples": [
+       "BVCA Report on Investment Activity",
+       "BT telecom deal notes"
+      ],
+      "keywords": [
+       "uk",
+       "united kingdom",
+       "britain"
+      ]
+     },
+     "India": {
+      "definition": "India only.",
+      "examples": [
+       "Bain-IVCA India PE Report",
+       "EY-IVCA monthly roundup"
+      ],
+      "keywords": [
+       "india",
+       "indian",
+       "ivca"
+      ]
+     },
+     "Asia-Pacific": {
+      "definition": "Asia-Pacific region or a country in it other than India.",
+      "examples": [
+       "Bain APAC PE Report",
+       "Japan buyout notes"
+      ],
+      "keywords": [
+       "asia",
+       "apac",
+       "asia-pacific",
+       "china",
+       "japan",
+       "australia"
+      ]
+     }
+    }
+   },
+   "sector": {
+    "multi": true,
+    "values": {
+     "Cross-sector": {
+      "definition": "No sector focus.",
+      "examples": [
+       "Bain GPER",
+       "KPMG Pulse"
+      ],
+      "keywords": []
+     },
+     "Technology": {
+      "definition": "Software, internet, IT services, AI.",
+      "examples": [
+       "Software secondaries discipline (Lazard)",
+       "AI capex (PwC)"
+      ],
+      "keywords": [
+       "software",
+       "technology",
+       "tech",
+       "ai",
+       "it services",
+       "saas"
+      ]
+     },
+     "Healthcare": {
+      "definition": "Providers, pharma services, medtech.",
+      "examples": [
+       "Healthcare continuation vehicles (Lazard)",
+       "India healthcare deals"
+      ],
+      "keywords": [
+       "healthcare",
+       "pharma",
+       "medtech",
+       "hospital"
+      ]
+     },
+     "Energy & infrastructure": {
+      "definition": "Power, renewables, transport, digital infrastructure.",
+      "examples": [
+       "$106tn infra need (McKinsey)",
+       "Data centres"
+      ],
+      "keywords": [
+       "energy",
+       "power",
+       "renewables",
+       "data center",
+       "data centre"
+      ]
+     },
+     "Consumer & retail": {
+      "definition": "Brands, retail, consumer services.",
+      "examples": [
+       "India consumer/retail momentum (Bain)"
+      ],
+      "keywords": [
+       "consumer",
+       "retail",
+       "brands"
+      ]
+     },
+     "Industrials": {
+      "definition": "Manufacturing, business services, supply chains.",
+      "examples": [
+       "India manufacturing (Bain)",
+       "Industrial supply chains (KPMG)"
+      ],
+      "keywords": [
+       "industrial",
+       "manufacturing",
+       "supply chain"
+      ]
+     },
+     "Financial services": {
+      "definition": "Banks, insurers, asset managers, fintech.",
+      "examples": [
+       "GP stake and manager M&A (Oliver Wyman)"
+      ],
+      "keywords": [
+       "financial services",
+       "insurance",
+       "bank",
+       "asset manager",
+       "fintech"
+      ]
+     }
+    }
+   },
+   "content_type": {
+    "multi": false,
+    "values": {
+     "Annual report": {
+      "definition": "Yearly flagship review of a market.",
+      "examples": [
+       "Bain GPER",
+       "McKinsey GPMR"
+      ],
+      "keywords": [
+       "annual report",
+       "report 2026",
+       "year in review"
+      ]
+     },
+     "Data update": {
+      "definition": "Quarterly, half-year or monthly figures with light commentary.",
+      "examples": [
+       "KPMG Pulse",
+       "EY-IVCA monthly roundup"
+      ],
+      "keywords": [
+       "quarterly",
+       "monthly",
+       "pulse",
+       "roundup",
+       "interim",
+       "q1",
+       "q2",
+       "q3",
+       "q4",
+       "h1"
+      ]
+     },
+     "Outlook": {
+      "definition": "Forward-looking view of the year ahead.",
+      "examples": [
+       "PwC 2026 outlook",
+       "Hamilton Lane Market Overview"
+      ],
+      "keywords": [
+       "outlook",
+       "predictions",
+       "trends",
+       "year ahead"
+      ]
+     },
+     "Insight article": {
+      "definition": "Argument-led piece on one theme.",
+      "examples": [
+       "BCG on PE's shifting advantage",
+       "Oliver Wyman on GP M&A"
+      ],
+      "keywords": [
+       "article",
+       "insight",
+       "perspective"
+      ]
+     },
+     "Legal & regulatory": {
+      "definition": "Law-firm or regulator update on structures and rules.",
+      "examples": [
+       "Ropes & Gray secondaries update",
+       "CMS deal-terms study"
+      ],
+      "keywords": [
+       "legal",
+       "regulatory",
+       "law",
+       "terms",
+       "structures"
+      ]
+     }
+    }
+   },
+   "themes": {
+    "multi": true,
+    "values": {
+     "AI": {
+      "definition": "AI as an investment theme or a tool for investors.",
+      "examples": [
+       "PwC: $5-8tn AI capex by 2030",
+       "McKinsey: agentic AI in real estate"
+      ],
+      "keywords": [
+       "ai",
+       "artificial intelligence",
+       "agentic",
+       "machine learning"
+      ]
+     },
+     "Liquidity & DPI": {
+      "definition": "The distribution drought and tools to fix it.",
+      "examples": [
+       "McKinsey DPI 6%",
+       "Hamilton Lane liquidity shortfall"
+      ],
+      "keywords": [
+       "dpi",
+       "distributions",
+       "liquidity",
+       "nav loan"
+      ]
+     },
+     "Private wealth": {
+      "definition": "Individual investors, evergreen and semi-liquid funds.",
+      "examples": [
+       "McKinsey BDC redemptions",
+       "Oliver Wyman wealth trends"
+      ],
+      "keywords": [
+       "wealth",
+       "retail",
+       "evergreen",
+       "semi-liquid",
+       "individual investors"
+      ]
+     },
+     "GP consolidation": {
+      "definition": "Manager M&A, scale advantages, megafunds.",
+      "examples": [
+       "Oliver Wyman race for scale",
+       "PwC: size matters in fundraising"
+      ],
+      "keywords": [
+       "consolidation",
+       "scale",
+       "megafund",
+       "m&a among managers",
+       "larger managers"
+      ]
+     },
+     "Continuation vehicles": {
+      "definition": "GP-led secondaries that hold assets longer.",
+      "examples": [
+       "Lazard: CV issuance beyond tech",
+       "KPMG: GPs turn to CVs"
+      ],
+      "keywords": [
+       "continuation vehicle",
+       "continuation fund",
+       "gp-led"
+      ]
+     },
+     "Rates & macro": {
+      "definition": "Interest rates, inflation, public-market comparisons.",
+      "examples": [
+       "BCG: rate tailwinds fade",
+       "McKinsey: returns vs S&P 500"
+      ],
+      "keywords": [
+       "interest rate",
+       "rates",
+       "inflation",
+       "macro"
+      ]
+     }
+    }
+   }
+  },
+  "naming": {
+   "pattern": "{yyyy}-{mm}_{PUBLISHER}_{ASSET}_{REGION}_{slug}",
+   "rules": [
+    "yyyy-mm is the publication month; use the period end for data updates",
+    "PUBLISHER is an upper-case short code from the publisher list (BAIN, MCK, OW, BCG, PWC, KPMG, LAZ, EY)",
+    "ASSET and REGION are the codes in asset_codes and region_codes",
+    "slug is the title in lower case, words joined by hyphens, at most 6 words"
+   ]
+  },
+  "asset_codes": {
+   "Buyout": "BO",
+   "Growth & VC": "VC",
+   "Private credit": "PCR",
+   "Infrastructure": "INF",
+   "Real estate": "RE",
+   "Secondaries": "SEC",
+   "Multi-asset": "MULTI"
+  },
+  "region_codes": {
+   "Global": "GLB",
+   "North America": "NAM",
+   "Europe": "EUR",
+   "UK": "UK",
+   "India": "IND",
+   "Asia-Pacific": "APAC"
+  }
+ },
+ "coverage": {
+  "rows": [
+   "Buyout",
+   "Growth & VC",
+   "Private credit",
+   "Infrastructure",
+   "Real estate",
+   "Secondaries",
+   "Multi-asset"
+  ],
+  "cols": [
+   "Fundraising",
+   "Deals & deployment",
+   "Value creation",
+   "Exits & liquidity",
+   "Returns & performance",
+   "GP strategy"
+  ],
+  "grid": {
+   "Buyout": {
+    "Fundraising": {
+     "brief": 4,
+     "queue": 3
+    },
+    "Deals & deployment": {
+     "brief": 4,
+     "queue": 8
+    },
+    "Value creation": {
+     "brief": 2,
+     "queue": 1
+    },
+    "Exits & liquidity": {
+     "brief": 4,
+     "queue": 5
+    },
+    "Returns & performance": {
+     "brief": 3,
+     "queue": 0
+    },
+    "GP strategy": {
+     "brief": 0,
+     "queue": 0
+    }
+   },
+   "Growth & VC": {
+    "Fundraising": {
+     "brief": 2,
+     "queue": 1
+    },
+    "Deals & deployment": {
+     "brief": 2,
+     "queue": 3
+    },
+    "Value creation": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Exits & liquidity": {
+     "brief": 2,
+     "queue": 0
+    },
+    "Returns & performance": {
+     "brief": 0,
+     "queue": 0
+    },
+    "GP strategy": {
+     "brief": 0,
+     "queue": 0
+    }
+   },
+   "Private credit": {
+    "Fundraising": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Deals & deployment": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Value creation": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Exits & liquidity": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Returns & performance": {
+     "brief": 1,
+     "queue": 0
+    },
+    "GP strategy": {
+     "brief": 0,
+     "queue": 0
+    }
+   },
+   "Infrastructure": {
+    "Fundraising": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Deals & deployment": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Value creation": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Exits & liquidity": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Returns & performance": {
+     "brief": 0,
+     "queue": 0
+    },
+    "GP strategy": {
+     "brief": 0,
+     "queue": 0
+    }
+   },
+   "Real estate": {
+    "Fundraising": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Deals & deployment": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Value creation": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Exits & liquidity": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Returns & performance": {
+     "brief": 0,
+     "queue": 0
+    },
+    "GP strategy": {
+     "brief": 0,
+     "queue": 0
+    }
+   },
+   "Secondaries": {
+    "Fundraising": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Deals & deployment": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Value creation": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Exits & liquidity": {
+     "brief": 1,
+     "queue": 2
+    },
+    "Returns & performance": {
+     "brief": 0,
+     "queue": 0
+    },
+    "GP strategy": {
+     "brief": 0,
+     "queue": 0
+    }
+   },
+   "Multi-asset": {
+    "Fundraising": {
+     "brief": 1,
+     "queue": 3
+    },
+    "Deals & deployment": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Value creation": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Exits & liquidity": {
+     "brief": 0,
+     "queue": 2
+    },
+    "Returns & performance": {
+     "brief": 0,
+     "queue": 2
+    },
+    "GP strategy": {
+     "brief": 1,
+     "queue": 4
+    }
+   }
+  },
+  "gaps": [
+   {
+    "row": "Buyout",
+    "col": "GP strategy"
+   },
+   {
+    "row": "Growth & VC",
+    "col": "Value creation"
+   },
+   {
+    "row": "Growth & VC",
+    "col": "Returns & performance"
+   },
+   {
+    "row": "Growth & VC",
+    "col": "GP strategy"
+   },
+   {
+    "row": "Private credit",
+    "col": "Value creation"
+   },
+   {
+    "row": "Private credit",
+    "col": "Exits & liquidity"
+   },
+   {
+    "row": "Private credit",
+    "col": "GP strategy"
+   },
+   {
+    "row": "Infrastructure",
+    "col": "Deals & deployment"
+   },
+   {
+    "row": "Infrastructure",
+    "col": "Returns & performance"
+   },
+   {
+    "row": "Infrastructure",
+    "col": "GP strategy"
+   },
+   {
+    "row": "Real estate",
+    "col": "Exits & liquidity"
+   },
+   {
+    "row": "Real estate",
+    "col": "Returns & performance"
+   },
+   {
+    "row": "Real estate",
+    "col": "GP strategy"
+   },
+   {
+    "row": "Secondaries",
+    "col": "Fundraising"
+   },
+   {
+    "row": "Secondaries",
+    "col": "Deals & deployment"
+   },
+   {
+    "row": "Secondaries",
+    "col": "Value creation"
+   },
+   {
+    "row": "Secondaries",
+    "col": "Returns & performance"
+   },
+   {
+    "row": "Secondaries",
+    "col": "GP strategy"
+   },
+   {
+    "row": "Multi-asset",
+    "col": "Deals & deployment"
+   },
+   {
+    "row": "Multi-asset",
+    "col": "Value creation"
+   },
+   {
+    "row": "Multi-asset",
+    "col": "Exits & liquidity"
+   },
+   {
+    "row": "Multi-asset",
+    "col": "Returns & performance"
+   }
+  ],
+  "row_field": "asset_class",
+  "col_field": "lifecycle"
+ },
+ "coverage_region": {
+  "rows": [
+   "Global",
+   "North America",
+   "Europe",
+   "UK",
+   "India",
+   "Asia-Pacific"
+  ],
+  "cols": [
+   "Buyout",
+   "Growth & VC",
+   "Private credit",
+   "Infrastructure",
+   "Real estate",
+   "Secondaries",
+   "Multi-asset"
+  ],
+  "grid": {
+   "Global": {
+    "Buyout": {
+     "brief": 4,
+     "queue": 2
+    },
+    "Growth & VC": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Private credit": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Infrastructure": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Real estate": {
+     "brief": 1,
+     "queue": 0
+    },
+    "Secondaries": {
+     "brief": 1,
+     "queue": 2
+    },
+    "Multi-asset": {
+     "brief": 1,
+     "queue": 6
+    }
+   },
+   "North America": {
+    "Buyout": {
+     "brief": 1,
+     "queue": 3
+    },
+    "Growth & VC": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Private credit": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Infrastructure": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Real estate": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Secondaries": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Multi-asset": {
+     "brief": 0,
+     "queue": 1
+    }
+   },
+   "Europe": {
+    "Buyout": {
+     "brief": 0,
+     "queue": 3
+    },
+    "Growth & VC": {
+     "brief": 0,
+     "queue": 1
+    },
+    "Private credit": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Infrastructure": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Real estate": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Secondaries": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Multi-asset": {
+     "brief": 0,
+     "queue": 0
+    }
+   },
+   "UK": {
+    "Buyout": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Growth & VC": {
+     "brief": 0,
+     "queue": 1
+    },
+    "Private credit": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Infrastructure": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Real estate": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Secondaries": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Multi-asset": {
+     "brief": 0,
+     "queue": 0
+    }
+   },
+   "India": {
+    "Buyout": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Growth & VC": {
+     "brief": 2,
+     "queue": 1
+    },
+    "Private credit": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Infrastructure": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Real estate": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Secondaries": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Multi-asset": {
+     "brief": 0,
+     "queue": 0
+    }
+   },
+   "Asia-Pacific": {
+    "Buyout": {
+     "brief": 0,
+     "queue": 1
+    },
+    "Growth & VC": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Private credit": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Infrastructure": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Real estate": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Secondaries": {
+     "brief": 0,
+     "queue": 0
+    },
+    "Multi-asset": {
+     "brief": 0,
+     "queue": 0
+    }
+   }
+  },
+  "gaps": [
+   {
+    "row": "Global",
+    "col": "Growth & VC"
+   },
+   {
+    "row": "North America",
+    "col": "Growth & VC"
+   },
+   {
+    "row": "North America",
+    "col": "Private credit"
+   },
+   {
+    "row": "North America",
+    "col": "Infrastructure"
+   },
+   {
+    "row": "North America",
+    "col": "Real estate"
+   },
+   {
+    "row": "North America",
+    "col": "Secondaries"
+   },
+   {
+    "row": "North America",
+    "col": "Multi-asset"
+   },
+   {
+    "row": "Europe",
+    "col": "Buyout"
+   },
+   {
+    "row": "Europe",
+    "col": "Growth & VC"
+   },
+   {
+    "row": "Europe",
+    "col": "Private credit"
+   },
+   {
+    "row": "Europe",
+    "col": "Infrastructure"
+   },
+   {
+    "row": "Europe",
+    "col": "Real estate"
+   },
+   {
+    "row": "Europe",
+    "col": "Secondaries"
+   },
+   {
+    "row": "Europe",
+    "col": "Multi-asset"
+   },
+   {
+    "row": "UK",
+    "col": "Buyout"
+   },
+   {
+    "row": "UK",
+    "col": "Growth & VC"
+   },
+   {
+    "row": "UK",
+    "col": "Private credit"
+   },
+   {
+    "row": "UK",
+    "col": "Infrastructure"
+   },
+   {
+    "row": "UK",
+    "col": "Real estate"
+   },
+   {
+    "row": "UK",
+    "col": "Secondaries"
+   },
+   {
+    "row": "UK",
+    "col": "Multi-asset"
+   },
+   {
+    "row": "India",
+    "col": "Buyout"
+   },
+   {
+    "row": "India",
+    "col": "Private credit"
+   },
+   {
+    "row": "India",
+    "col": "Infrastructure"
+   },
+   {
+    "row": "India",
+    "col": "Real estate"
+   },
+   {
+    "row": "India",
+    "col": "Secondaries"
+   },
+   {
+    "row": "India",
+    "col": "Multi-asset"
+   },
+   {
+    "row": "Asia-Pacific",
+    "col": "Buyout"
+   },
+   {
+    "row": "Asia-Pacific",
+    "col": "Growth & VC"
+   },
+   {
+    "row": "Asia-Pacific",
+    "col": "Private credit"
+   },
+   {
+    "row": "Asia-Pacific",
+    "col": "Infrastructure"
+   },
+   {
+    "row": "Asia-Pacific",
+    "col": "Real estate"
+   },
+   {
+    "row": "Asia-Pacific",
+    "col": "Secondaries"
+   },
+   {
+    "row": "Asia-Pacific",
+    "col": "Multi-asset"
+   }
+  ],
+  "row_field": "region",
+  "col_field": "asset_class"
+ },
+ "eval": {
+  "questions": {
+   "summary": {
+    "questions": 32,
+    "answerable": 25,
+    "unanswerable": 7,
+    "answer_accuracy": 1.0,
+    "citation_accuracy": 1.0,
+    "abstained_correctly": 1.0,
+    "false_abstentions": 0,
+    "overall": 1.0
+   },
+   "results": [
+    {
+     "qid": "Q01",
+     "question": "How much did global buyout investment rise in 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC001",
+     "expected_text": "$904 billion",
+     "answered": true,
+     "answer": "Global buyout investment rose 44% to $904 billion in 2025.",
+     "cited_doc": "PC001",
+     "cited_where": "Investments",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q02",
+     "question": "What was global buyout-backed exit value in 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC001",
+     "expected_text": "$717 billion",
+     "answered": true,
+     "answer": "Global buyout-backed exit value rose 47% to $717 billion in 2025, while exit count fell 2% to 1,570.",
+     "cited_doc": "PC001",
+     "cited_where": "Exits",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q03",
+     "question": "How much did buyout fundraising fall in 2025 according to Bain?",
+     "answerable": "yes",
+     "expected_doc": "PC001",
+     "expected_text": "$395 billion",
+     "answered": true,
+     "answer": "Buyout fundraising, the largest category, fell 16% to $395 billion in 2025.",
+     "cited_doc": "PC001",
+     "cited_where": "Fund-raising",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q04",
+     "question": "What were distributions as a share of NAV?",
+     "answerable": "yes",
+     "expected_doc": "PC001",
+     "expected_text": "14%",
+     "answered": true,
+     "answer": "Distributions as a share of NAV stayed at about 14%, a level last seen in 2008-09.",
+     "cited_doc": "PC001",
+     "cited_where": "Returns",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q05",
+     "question": "What was the median buyout purchase multiple in 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC006",
+     "expected_text": "11.8x",
+     "answered": true,
+     "answer": "The median buyout purchase multiple rose from 11.3x EBITDA in 2024 to 11.8x in 2025.",
+     "cited_doc": "PC006",
+     "cited_where": "More technical, demanding terrain, Exhibit 3",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q06",
+     "question": "What was DPI in the 12 months to June 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC006",
+     "expected_text": "6%",
+     "answered": true,
+     "answer": "DPI was 6% in the 12 months to June 2025, against a 2015-19 average of 16%.",
+     "cited_doc": "PC006",
+     "cited_where": "Different equipment needed going forward",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q07",
+     "question": "How did top-quartile buyout returns compare with the S&P 500?",
+     "answerable": "yes",
+     "expected_doc": "PC006",
+     "expected_text": "18%",
+     "answered": true,
+     "answer": "Top-quartile global buyout returns averaged 8% in 2025, against 18% for the S&P 500 and 22% for MSCI World.",
+     "cited_doc": "PC006",
+     "cited_where": "More technical, demanding terrain",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q08",
+     "question": "What share of buyout-backed companies were held four years or longer?",
+     "answerable": "yes",
+     "expected_doc": "PC006",
+     "expected_text": "52%",
+     "answered": true,
+     "answer": "52% of buyout-backed portfolio companies had been held for four years or longer in 2025.",
+     "cited_doc": "PC006",
+     "cited_where": "Exits",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q09",
+     "question": "How much did India PE-VC investment fall in 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC003",
+     "expected_text": "$36 billion",
+     "answered": true,
+     "answer": "India PE-VC investment fell about 17% to roughly $36 billion in 2025.",
+     "cited_doc": "PC003",
+     "cited_where": "Executive summary",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q10",
+     "question": "How did India deal volume change in 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC003",
+     "expected_text": "10%",
+     "answered": true,
+     "answer": "India deal volume rose about 10% in 2025 while average deal size fell about 25%.",
+     "cited_doc": "PC003",
+     "cited_where": "Executive summary",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q11",
+     "question": "What were private credit direct loan spreads at end-2025?",
+     "answerable": "yes",
+     "expected_doc": "PC007",
+     "expected_text": "544",
+     "answered": true,
+     "answer": "Global new-issue direct loan median spreads fell to 544 basis points at end-2025 from 596 at end-2024.",
+     "cited_doc": "PC007",
+     "cited_where": "Competition intensifies, Exhibit 2",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q12",
+     "question": "What was the pooled net IRR for private credit in 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC007",
+     "expected_text": "8.5%",
+     "answered": true,
+     "answer": "Pooled net IRR for private credit was 8.5% in 2025, up from 7.0% in 2024.",
+     "cited_doc": "PC007",
+     "cited_where": "Performance held steady",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q13",
+     "question": "How much did closed-end infrastructure fundraising reach in 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC008",
+     "expected_text": "$200 billion",
+     "answered": true,
+     "answer": "Closed-end infrastructure fundraising reached nearly $200 billion in 2025, above the previous high of $180 billion in 2022.",
+     "cited_doc": "PC008",
+     "cited_where": "2025: The surge of private capital",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q14",
+     "question": "What share of LPs plan to increase infrastructure allocations?",
+     "answerable": "yes",
+     "expected_doc": "PC008",
+     "expected_text": "51%",
+     "answered": true,
+     "answer": "51% of about 300 surveyed LPs plan to raise infrastructure allocations over three years, ahead of buyout (35%) and real estate (30%).",
+     "cited_doc": "PC008",
+     "cited_where": "LPs increase allocations",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q15",
+     "question": "How much did data centre deal volumes grow?",
+     "answerable": "yes",
+     "expected_doc": "PC009",
+     "expected_text": "37%",
+     "answered": true,
+     "answer": "Data centre deal volumes rose 37% in 2025.",
+     "cited_doc": "PC009",
+     "cited_where": "A look at 2025, Exhibit 1",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q16",
+     "question": "What was global real estate deal value in 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC009",
+     "expected_text": "$873 billion",
+     "answered": true,
+     "answer": "Global real estate deal value rose about 12% to $873 billion in 2025, with transaction count broadly flat.",
+     "cited_doc": "PC009",
+     "cited_where": "A look at 2025, Exhibit 1",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q17",
+     "question": "Which managers are gaining share of global fundraising?",
+     "answerable": "yes",
+     "expected_doc": "PC010",
+     "expected_text": "$10 billion",
+     "answered": true,
+     "answer": "Managers with more than $10 billion of AUM have steadily gained share of global fundraising over two decades.",
+     "cited_doc": "PC010",
+     "cited_where": "Key takeaways; Private market consolidation is reshaping the competitive landscape",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q18",
+     "question": "What is the IRR gap between top-quartile and bottom-quartile funds?",
+     "answerable": "yes",
+     "expected_doc": "PC016",
+     "expected_text": "20.7%",
+     "answered": true,
+     "answer": "From 2003 to 2022, top-quartile funds beat bottom-quartile funds by about 13 points of annual IRR (20.7% vs 7.5%).",
+     "cited_doc": "PC016",
+     "cited_where": "Why PE still merits a central role in portfolio construction",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q19",
+     "question": "How much higher are returns for specialised funds?",
+     "answerable": "yes",
+     "expected_doc": "PC016",
+     "expected_text": "200 basis points",
+     "answered": true,
+     "answer": "Specialised funds deliver returns about 200 basis points higher than generalist funds.",
+     "cited_doc": "PC016",
+     "cited_where": "What investors and managers should do now",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q20",
+     "question": "What was secondary market volume in H1 2026?",
+     "answerable": "yes",
+     "expected_doc": "PC028",
+     "expected_text": "$124 billion",
+     "answered": true,
+     "answer": "Secondary market volume was about $124 billion in H1 2026, up about 28% and a first-half record.",
+     "cited_doc": "PC028",
+     "cited_where": "Introduction",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q21",
+     "question": "What does Lazard forecast for full-year 2026 secondary volume?",
+     "answerable": "yes",
+     "expected_doc": "PC028",
+     "expected_text": "$275 billion",
+     "answered": true,
+     "answer": "Lazard forecasts $275 billion of secondary volume for full-year 2026.",
+     "cited_doc": "PC028",
+     "cited_where": "Introduction",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q22",
+     "question": "How large is the global inventory of PE-backed companies?",
+     "answerable": "yes",
+     "expected_doc": "PC022",
+     "expected_text": "32,500",
+     "answered": true,
+     "answer": "The global inventory of PE-backed companies rose to about 32,500 from 29,400 a year earlier.",
+     "cited_doc": "PC022",
+     "cited_where": "Secondary markets are easing exit pressure, but not eliminating it",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q23",
+     "question": "What was US private equity fundraising by Q3 2026?",
+     "answerable": "yes",
+     "expected_doc": "PC025",
+     "expected_text": "$221.4 billion",
+     "answered": true,
+     "answer": "US private equity fundraising was $221.4 billion across 350 funds, the lowest level since 2020.",
+     "cited_doc": "PC025",
+     "cited_where": "PE fundraising at lowest level since 2020",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q24",
+     "question": "What were India PE/VC exits in October 2026?",
+     "answerable": "yes",
+     "expected_doc": "PC021",
+     "expected_text": "$544 million",
+     "answered": true,
+     "answer": "India exits were $544 million across 21 deals in October 2026, the weakest month since July 2022.",
+     "cited_doc": "PC021",
+     "cited_where": "Exits",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q25",
+     "question": "How much AI-related capex does PwC expect by 2030?",
+     "answerable": "yes",
+     "expected_doc": "PC022",
+     "expected_text": "$5 trillion",
+     "answered": true,
+     "answer": "PwC estimates $5 trillion to $8 trillion of AI-related capex will be needed by 2030.",
+     "cited_doc": "PC022",
+     "cited_where": "AI comes to the fore",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q26",
+     "question": "What was Blackstone's fundraising in 2025?",
+     "answerable": "no",
+     "expected_doc": "",
+     "expected_text": "",
+     "answered": false,
+     "answer": "I don't know. The library has nothing on: blackstone.",
+     "cited_doc": "",
+     "cited_where": "",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q27",
+     "question": "What is the median holding period for Japanese buyouts?",
+     "answerable": "no",
+     "expected_doc": "",
+     "expected_text": "",
+     "answered": false,
+     "answer": "I don't know. The library has nothing on: japanese.",
+     "cited_doc": "",
+     "cited_where": "",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q28",
+     "question": "How much did Apollo raise for its latest flagship fund?",
+     "answerable": "no",
+     "expected_doc": "",
+     "expected_text": "",
+     "answered": false,
+     "answer": "I don't know. The library has nothing on: apollo.",
+     "cited_doc": "",
+     "cited_where": "",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q29",
+     "question": "What was Latin America venture capital investment in 2019?",
+     "answerable": "no",
+     "expected_doc": "",
+     "expected_text": "",
+     "answered": false,
+     "answer": "I don't know. The library has nothing on: 2019, america, latin.",
+     "cited_doc": "",
+     "cited_where": "",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q30",
+     "question": "What is the default rate on venture debt?",
+     "answerable": "no",
+     "expected_doc": "",
+     "expected_text": "",
+     "answered": false,
+     "answer": "I don't know. Most of the question's terms are not in the library: default, venture, debt.",
+     "cited_doc": "",
+     "cited_where": "",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q31",
+     "question": "Which Indian unicorns listed on the stock exchange in 2026?",
+     "answerable": "no",
+     "expected_doc": "",
+     "expected_text": "",
+     "answered": false,
+     "answer": "I don't know. Most of the question's terms are not in the library: unicorn, listed, stock, exchange.",
+     "cited_doc": "",
+     "cited_where": "",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "Q32",
+     "question": "What carried interest rate do mid-market funds charge?",
+     "answerable": "no",
+     "expected_doc": "",
+     "expected_text": "",
+     "answered": false,
+     "answer": "I don't know. The best passage covers only 14% of the question's terms.",
+     "cited_doc": "",
+     "cited_where": "",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    }
+   ]
+  },
+  "holdout_questions": {
+   "summary": {
+    "questions": 15,
+    "answerable": 12,
+    "unanswerable": 3,
+    "answer_accuracy": 0.8333333333333334,
+    "citation_accuracy": 0.9166666666666666,
+    "abstained_correctly": 1.0,
+    "false_abstentions": 0,
+    "overall": 0.8666666666666667
+   },
+   "results": [
+    {
+     "qid": "H01",
+     "question": "How many buyout deals were done globally in 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC001",
+     "expected_text": "3,018",
+     "answered": true,
+     "answer": "India moved into a more disciplined phase in 2025: total PE-VC investment fell as large-cap deals slowed, but more, smaller deals were done and exits held up, so the story is selectivity rather than retreat.",
+     "cited_doc": "PC003",
+     "cited_where": "Key takeaway (brief)",
+     "answer_correct": false,
+     "citation_correct": false,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H02",
+     "question": "What was closed-end private equity fundraising in 2025 per McKinsey?",
+     "answerable": "yes",
+     "expected_doc": "PC006",
+     "expected_text": "$616 billion",
+     "answered": true,
+     "answer": "Closed-end private equity fundraising fell 17% to about $616 billion in 2025.",
+     "cited_doc": "PC006",
+     "cited_where": "Fundraisers, Exhibit 8",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H03",
+     "question": "By how much did US direct lending volume drop in 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC007",
+     "expected_text": "10%",
+     "answered": true,
+     "answer": "US direct lending volume fell about 10% in 2025 and deal count fell about 16%.",
+     "cited_doc": "PC007",
+     "cited_where": "Dealmaking retrenches",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H04",
+     "question": "What were BDC redemptions as a share of NAV in Q4 2025?",
+     "answerable": "yes",
+     "expected_doc": "PC007",
+     "expected_text": "4.5%",
+     "answered": true,
+     "answer": "BDC redemptions averaged 4.5% of NAV in Q4 2025, based on Fitch Ratings analysis.",
+     "cited_doc": "PC007",
+     "cited_where": "Wealth channel and intermittent-liquidity vehicles",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H05",
+     "question": "What is infrastructure dry powder as a share of AUM?",
+     "answerable": "yes",
+     "expected_doc": "PC008",
+     "expected_text": "23%",
+     "answered": true,
+     "answer": "Infrastructure dry powder fell to 23% of AUM by mid-2025, nearly half the prior decade's highs.",
+     "cited_doc": "PC008",
+     "cited_where": "Dry powder moderates",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H06",
+     "question": "How much value could agentic AI create in real estate each year?",
+     "answerable": "yes",
+     "expected_doc": "PC009",
+     "expected_text": "$430 billion",
+     "answered": true,
+     "answer": "Agentic AI could create $430 billion to $550 billion of value a year across real estate, construction and development.",
+     "cited_doc": "PC009",
+     "cited_where": "AI: Accelerating from pilot to production",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H07",
+     "question": "How fast does Oliver Wyman expect private-market AUM to grow?",
+     "answerable": "yes",
+     "expected_doc": "PC010",
+     "expected_text": "12%",
+     "answered": true,
+     "answer": "Oliver Wyman expects private-market AUM to grow about 12% a year over five years, against about 8% for liquid asset classes.",
+     "cited_doc": "PC010",
+     "cited_where": "Key takeaways",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H08",
+     "question": "How much equity value does an extra $10 million of EBITDA add at exit?",
+     "answerable": "yes",
+     "expected_doc": "PC016",
+     "expected_text": "$100 million",
+     "answered": true,
+     "answer": "Every extra $10 million of EBITDA can add about $100 million to $120 million of equity value at exit.",
+     "cited_doc": "PC016",
+     "cited_where": "PE-backed firms may be positioned to capitalize on AI faster",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H09",
+     "question": "How were H1 2026 secondaries split between GP-led and LP-led deals?",
+     "answerable": "yes",
+     "expected_doc": "PC028",
+     "expected_text": "$61 billion",
+     "answered": true,
+     "answer": "GP-led secondaries were $61 billion and LP-led transactions $63 billion in H1 2026.",
+     "cited_doc": "PC028",
+     "cited_where": "Introduction",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H10",
+     "question": "What was global PE deal value by the end of Q3 2026?",
+     "answerable": "yes",
+     "expected_doc": "PC025",
+     "expected_text": "$1.5 trillion",
+     "answered": true,
+     "answer": "Global private equity investment reached $1.5 trillion across 14,650 deals by the end of Q3 2026.",
+     "cited_doc": "PC025",
+     "cited_where": "Global insights",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H11",
+     "question": "How many funds raised money in the US by Q3 2026?",
+     "answerable": "yes",
+     "expected_doc": "PC025",
+     "expected_text": "350",
+     "answered": true,
+     "answer": "US funds above $1 billion raised $185.1 billion across 54 vehicles, most of the total.",
+     "cited_doc": "PC025",
+     "cited_where": "PE fundraising at lowest level since 2020",
+     "answer_correct": false,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H12",
+     "question": "What was India's buyout investment in October 2026?",
+     "answerable": "yes",
+     "expected_doc": "PC021",
+     "expected_text": "$6.0 billion",
+     "answered": true,
+     "answer": "Large deals made up 84% of India's October 2026 PE/VC investment, and buyouts totalled $6.0 billion.",
+     "cited_doc": "PC021",
+     "cited_where": "Investments",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H13",
+     "question": "What returns did European growth equity funds deliver in 2024?",
+     "answerable": "no",
+     "expected_doc": "",
+     "expected_text": "",
+     "answered": false,
+     "answer": "I don't know. The library has nothing on: european.",
+     "cited_doc": "",
+     "cited_where": "",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H14",
+     "question": "How much did KKR deploy in Indian infrastructure?",
+     "answerable": "no",
+     "expected_doc": "",
+     "expected_text": "",
+     "answered": false,
+     "answer": "I don't know. The library has nothing on: kkr.",
+     "cited_doc": "",
+     "cited_where": "",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    },
+    {
+     "qid": "H15",
+     "question": "What is the average management fee for private credit funds?",
+     "answerable": "no",
+     "expected_doc": "",
+     "expected_text": "",
+     "answered": false,
+     "answer": "I don't know. The best passage covers only 33% of the question's terms.",
+     "cited_doc": "",
+     "cited_where": "",
+     "answer_correct": true,
+     "citation_correct": true,
+     "abstention_correct": true
+    }
+   ]
+  }
+ },
+ "tagger_agreement": {
+  "asset_class": 0.7878787878787878,
+  "region": 0.9090909090909091,
+  "content_type": 0.6363636363636364,
+  "n": 33
+ },
+ "search_config": {
+  "stop": [
+   "a",
+   "about",
+   "after",
+   "all",
+   "also",
+   "an",
+   "and",
+   "any",
+   "are",
+   "as",
+   "at",
+   "be",
+   "been",
+   "between",
+   "both",
+   "but",
+   "by",
+   "can",
+   "could",
+   "did",
+   "do",
+   "does",
+   "each",
+   "for",
+   "from",
+   "get",
+   "give",
+   "had",
+   "has",
+   "have",
+   "how",
+   "i",
+   "if",
+   "in",
+   "into",
+   "is",
+   "it",
+   "its",
+   "many",
+   "me",
+   "more",
+   "most",
+   "much",
+   "my",
+   "of",
+   "on",
+   "or",
+   "other",
+   "our",
+   "over",
+   "per",
+   "s",
+   "show",
+   "since",
+   "so",
+   "such",
+   "tell",
+   "than",
+   "that",
+   "the",
+   "their",
+   "them",
+   "then",
+   "there",
+   "these",
+   "they",
+   "this",
+   "to",
+   "under",
+   "up",
+   "us",
+   "very",
+   "via",
+   "vs",
+   "was",
+   "we",
+   "were",
+   "what",
+   "when",
+   "where",
+   "which",
+   "who",
+   "why",
+   "will",
+   "with",
+   "would",
+   "you",
+   "your"
+  ],
+  "syn": {
+   "pe": [
+    "private",
+    "equity"
+   ],
+   "vc": [
+    "venture"
+   ],
+   "infra": [
+    "infrastructure"
+   ],
+   "fund-raising": [
+    "fundraising"
+   ],
+   "lps": [
+    "lp"
+   ],
+   "gps": [
+    "gp"
+   ],
+   "datacenter": [
+    "data",
+    "centre"
+   ],
+   "center": [
+    "centre"
+   ],
+   "centers": [
+    "centre"
+   ],
+   "secondaries": [
+    "secondary"
+   ]
+  },
+  "irregular": {
+   "fell": "fall",
+   "fallen": "fall",
+   "rose": "rise",
+   "risen": "rise",
+   "grew": "grow",
+   "grown": "grow",
+   "raised": "raise",
+   "centre": "centre",
+   "center": "centre"
+  },
+  "kind_weight": {
+   "data": 1.0,
+   "takeaway": 1.0,
+   "so_what": 0.8,
+   "pdf": 1.0
+  },
+  "k1": 1.5,
+  "b": 0.75,
+  "min_coverage": 0.5
+ }
+}

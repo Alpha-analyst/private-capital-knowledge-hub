@@ -1,0 +1,16 @@
+qid,question,answerable,expected_doc,expected_text
+H01,How many buyout deals were done globally in 2025?,yes,PC001,"3,018"
+H02,What was closed-end private equity fundraising in 2025 per McKinsey?,yes,PC006,$616 billion
+H03,By how much did US direct lending volume drop in 2025?,yes,PC007,10%
+H04,What were BDC redemptions as a share of NAV in Q4 2025?,yes,PC007,4.5%
+H05,What is infrastructure dry powder as a share of AUM?,yes,PC008,23%
+H06,How much value could agentic AI create in real estate each year?,yes,PC009,$430 billion
+H07,How fast does Oliver Wyman expect private-market AUM to grow?,yes,PC010,12%
+H08,How much equity value does an extra $10 million of EBITDA add at exit?,yes,PC016,$100 million
+H09,How were H1 2026 secondaries split between GP-led and LP-led deals?,yes,PC028,$61 billion
+H10,What was global PE deal value by the end of Q3 2026?,yes,PC025,$1.5 trillion
+H11,How many funds raised money in the US by Q3 2026?,yes,PC025,350
+H12,What was India's buyout investment in October 2026?,yes,PC021,$6.0 billion
+H13,What returns did European growth equity funds deliver in 2024?,no,,
+H14,How much did KKR deploy in Indian infrastructure?,no,,
+H15,What is the average management fee for private credit funds?,no,,

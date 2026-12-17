@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private Capital Knowledge Hub</title>
+<meta name="description" content="A curated, tagged library of private capital research with one-page briefs, a cited question-answering assistant, a coverage-gap view and a tagging tool.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <p class="eyebrow">Private capital · intellectual capital library</p>
+    <h1>Private Capital Knowledge Hub</h1>
+    <p class="sub" id="sub"></p>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+<nav class="tabs" id="tabs" role="tablist">
+  <button role="tab" data-tab="ask" aria-selected="true">Ask the library</button>
+  <button role="tab" data-tab="library">Library</button>
+  <button role="tab" data-tab="coverage">Coverage &amp; gaps</button>
+  <button role="tab" data-tab="tag">Tag a new document</button>
+  <button role="tab" data-tab="eval">Evaluation</button>
+  <button role="tab" data-tab="taxonomy">Taxonomy guide</button>
+</nav>
+<main>
+  <section class="panel active" data-panel="ask">
+    <form id="askForm" class="ask" autocomplete="off">
+      <input id="q" type="search" placeholder="Ask a question, e.g. What was DPI in 2025?" aria-label="Question">
+      <button type="submit">Ask</button>
+    </form>
+    <div class="examples" id="examples"></div>
+    <div id="answer"></div>
+    <p class="note">Answers come only from the briefs in this library, word for word, with the report and section they came from. When nothing in the library covers the question, the assistant says "I don't know" instead of guessing.</p>
+  </section>
+
+  <section class="panel" data-panel="library">
+    <div class="libwrap">
+      <aside class="facets" id="facets"></aside>
+      <div>
+        <div class="toolbar"><input id="libSearch" type="search" placeholder="Search titles and takeaways" aria-label="Search the library"><span id="libCount"></span></div>
+        <div id="libList"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" data-panel="brief"><div id="briefView"></div></section>
+
+  <section class="panel" data-panel="coverage">
+    <div class="card"><h2>Asset class × lifecycle</h2>
+      <p class="note lead">Each cell counts reports with a full brief and reports still in the capture queue. Red cells have nothing yet: those are the gaps to fill next.</p>
+      <div id="covGrid" class="scroll"></div></div>
+    <div class="grid2">
+      <div class="card"><h2>Region × asset class</h2><div id="covRegion" class="scroll"></div></div>
+      <div class="card"><h2>Capture queue: what to brief next</h2><div id="queue"></div></div>
+    </div>
+  </section>
+
+  <section class="panel" data-panel="tag">
+    <div class="grid2">
+      <div class="card"><h2>New document</h2>
+        <label class="field">Title<input id="tagTitle" value="Jefferies Global Secondary Market Review, H1 2026: continuation vehicles and LP-led volume"></label>
+        <label class="field">Publisher code<input id="tagPub" value="JEF" maxlength="6"></label>
+        <label class="field">Publication date<input id="tagDate" type="date" value="2026-07-15"></label>
+        <label class="field">Text or abstract (optional)<textarea id="tagBody" rows="7" placeholder="Paste the executive summary for better suggestions"></textarea></label>
+      </div>
+      <div class="card"><h2>Suggested tags</h2><div id="tagOut"></div>
+        <p class="note">Suggestions come from the keyword lists in the taxonomy guide, so a person still confirms every tag. Agreement with the hand-tagged library: <span id="agree"></span>.</p></div>
+    </div>
+  </section>
+
+  <section class="panel" data-panel="eval">
+    <div class="kpis" id="evalKpis"></div>
+    <div class="card"><h2>Held-out questions (written after tuning, never used to tune)</h2><div id="evalHold"></div></div>
+    <div class="card"><h2>Tuning questions</h2><div id="evalTune"></div></div>
+  </section>
+
+  <section class="panel" data-panel="taxonomy"><div id="taxView"></div></section>
+</main>
+<footer>Built by Subhadip Pal. Briefs summarise public reports in my own words and quote their figures with the section they came from; the reports themselves are not stored here. Not affiliated with any publisher. <a href="https://github.com/Alpha-analyst/private-capital-knowledge-hub">Source code</a></footer>
+<script src="search.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

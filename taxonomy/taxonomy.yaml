@@ -1,0 +1,67 @@
+# Private capital knowledge hub taxonomy, v1.0 (17 Dec 2026)
+# Single-value fields: asset_class, region, content_type. Multi-value: lifecycle, sector, themes.
+fields:
+  asset_class:
+    multi: false
+    values:
+      Buyout: {definition: "Control investments in mature companies, usually leveraged.", examples: ["Bain Global PE Report", "PitchBook US PE Breakdown"], keywords: [buyout, leveraged, lbo, sponsor, take-private, private equity]}
+      Growth & VC: {definition: "Minority or early-stage equity in high-growth companies.", examples: ["Bain India VC Report", "EY-IVCA PE/VC roundup"], keywords: [venture, growth capital, startup, seed, series, vc]}
+      Private credit: {definition: "Non-bank lending: direct lending, mezzanine, asset-based finance, BDCs.", examples: ["McKinsey GPMR private credit chapter", "Ropes & Gray NAV loan alerts"], keywords: [private credit, direct lending, spreads, bdc, lender, loan, asset-based]}
+      Infrastructure: {definition: "Long-life physical assets with contracted or regulated cash flows: energy, transport, digital.", examples: ["McKinsey GPMR infrastructure chapter", "Infra fund LP surveys"], keywords: [infrastructure, energy transition, utilities, transport, digital infrastructure, data centres]}
+      Real estate: {definition: "Private equity and debt in property, including data centres and logistics.", examples: ["McKinsey GPMR real estate chapter", "Property fund outlooks"], keywords: [real estate, property, cap rate, office, logistics, residential]}
+      Secondaries: {definition: "Trading existing fund interests (LP-led) or portfolios via GP-led deals and continuation vehicles.", examples: ["Lazard Secondary Market Report", "Jefferies Global Secondary Market Review"], keywords: [secondary, secondaries, continuation vehicle, gp-led, lp-led, nav]}
+      Multi-asset: {definition: "Covers several private asset classes with no single focus.", examples: ["BCG Global Principal Investors Report", "Hamilton Lane Market Overview"], keywords: [private markets, alternatives, asset management, multi-strategy]}
+  lifecycle:
+    multi: true
+    values:
+      Fundraising: {definition: "Capital raised by funds, LP appetite, fund sizes, time to close.", examples: ["Buyout fundraising fell 16% to $395bn (Bain)", "Closed-end credit fundraising ~$165bn (McKinsey)"], keywords: [fundraising, fund-raising, capital raised, commitments, lp appetite, dry powder]}
+      Deals & deployment: {definition: "New investments: deal value, count, size, multiples, sectors.", examples: ["Buyout investment $904bn (Bain)", "Median purchase multiple 11.8x (McKinsey)"], keywords: [deal value, deals, investment, deployment, multiple, transactions, dealmaking]}
+      Value creation: {definition: "How returns are made after entry: operations, pricing, AI, buy-and-build.", examples: ["BCG on measurable operating skill", "Oliver Wyman on M&A-driven margin expansion"], keywords: [value creation, operational, margin, efficiency, buy-and-build, operating skill]}
+      Exits & liquidity: {definition: "Exits, distributions, DPI, IPOs, continuation vehicles, NAV loans.", examples: ["Exit value $717bn (Bain)", "DPI 6% vs 16% 2015-19 average (McKinsey)"], keywords: [exit, exits, distributions, dpi, liquidity, ipo, continuation]}
+      Returns & performance: {definition: "IRR, TVPI, dispersion, persistence, benchmarks vs public markets.", examples: ["Top-quartile buyout returns 8% vs S&P 500 18% (McKinsey)", "Top vs bottom quartile 20.7% vs 7.5% IRR (BCG)"], keywords: [returns, irr, performance, quartile, tvpi, benchmark]}
+      GP strategy: {definition: "Manager business models: scale, consolidation, wealth channel, specialisation.", examples: ["Oliver Wyman on GP M&A", "PwC on megafunds"], keywords: [gp, manager, consolidation, scale, platform, wealth, retail, evergreen, specialised]}
+  region:
+    multi: false
+    values:
+      Global: {definition: "Two or more continents with no single focus.", examples: ["Bain GPER", "McKinsey GPMR"], keywords: [global, worldwide]}
+      North America: {definition: "US and Canada.", examples: ["KPMG US Pulse", "PitchBook US PE Breakdown"], keywords: [u.s., us, united states, north america, canada]}
+      Europe: {definition: "Continental Europe including the UK when not split out.", examples: ["Invest Europe activity report", "CMS European PE Study"], keywords: [europe, european, eu]}
+      UK: {definition: "United Kingdom only.", examples: ["BVCA Report on Investment Activity", "BT telecom deal notes"], keywords: [uk, united kingdom, britain]}
+      India: {definition: "India only.", examples: ["Bain-IVCA India PE Report", "EY-IVCA monthly roundup"], keywords: [india, indian, ivca]}
+      Asia-Pacific: {definition: "Asia-Pacific region or a country in it other than India.", examples: ["Bain APAC PE Report", "Japan buyout notes"], keywords: [asia, apac, asia-pacific, china, japan, australia]}
+  sector:
+    multi: true
+    values:
+      Cross-sector: {definition: "No sector focus.", examples: ["Bain GPER", "KPMG Pulse"], keywords: []}
+      Technology: {definition: "Software, internet, IT services, AI.", examples: ["Software secondaries discipline (Lazard)", "AI capex (PwC)"], keywords: [software, technology, tech, ai, it services, saas]}
+      Healthcare: {definition: "Providers, pharma services, medtech.", examples: ["Healthcare continuation vehicles (Lazard)", "India healthcare deals"], keywords: [healthcare, pharma, medtech, hospital]}
+      Energy & infrastructure: {definition: "Power, renewables, transport, digital infrastructure.", examples: ["$106tn infra need (McKinsey)", "Data centres"], keywords: [energy, power, renewables, data center, data centre]}
+      Consumer & retail: {definition: "Brands, retail, consumer services.", examples: ["India consumer/retail momentum (Bain)"], keywords: [consumer, retail, brands]}
+      Industrials: {definition: "Manufacturing, business services, supply chains.", examples: ["India manufacturing (Bain)", "Industrial supply chains (KPMG)"], keywords: [industrial, manufacturing, supply chain]}
+      Financial services: {definition: "Banks, insurers, asset managers, fintech.", examples: ["GP stake and manager M&A (Oliver Wyman)"], keywords: [financial services, insurance, bank, asset manager, fintech]}
+  content_type:
+    multi: false
+    values:
+      Annual report: {definition: "Yearly flagship review of a market.", examples: ["Bain GPER", "McKinsey GPMR"], keywords: [annual report, report 2026, year in review]}
+      Data update: {definition: "Quarterly, half-year or monthly figures with light commentary.", examples: ["KPMG Pulse", "EY-IVCA monthly roundup"], keywords: [quarterly, monthly, pulse, roundup, interim, q1, q2, q3, q4, h1]}
+      Outlook: {definition: "Forward-looking view of the year ahead.", examples: ["PwC 2026 outlook", "Hamilton Lane Market Overview"], keywords: [outlook, predictions, trends, year ahead]}
+      Insight article: {definition: "Argument-led piece on one theme.", examples: ["BCG on PE's shifting advantage", "Oliver Wyman on GP M&A"], keywords: [article, insight, perspective]}
+      Legal & regulatory: {definition: "Law-firm or regulator update on structures and rules.", examples: ["Ropes & Gray secondaries update", "CMS deal-terms study"], keywords: [legal, regulatory, law, terms, structures]}
+  themes:
+    multi: true
+    values:
+      AI: {definition: "AI as an investment theme or a tool for investors.", examples: ["PwC: $5-8tn AI capex by 2030", "McKinsey: agentic AI in real estate"], keywords: [ai, artificial intelligence, agentic, machine learning]}
+      Liquidity & DPI: {definition: "The distribution drought and tools to fix it.", examples: ["McKinsey DPI 6%", "Hamilton Lane liquidity shortfall"], keywords: [dpi, distributions, liquidity, nav loan]}
+      Private wealth: {definition: "Individual investors, evergreen and semi-liquid funds.", examples: ["McKinsey BDC redemptions", "Oliver Wyman wealth trends"], keywords: [wealth, retail, evergreen, semi-liquid, individual investors]}
+      GP consolidation: {definition: "Manager M&A, scale advantages, megafunds.", examples: ["Oliver Wyman race for scale", "PwC: size matters in fundraising"], keywords: [consolidation, scale, megafund, m&a among managers, larger managers]}
+      Continuation vehicles: {definition: "GP-led secondaries that hold assets longer.", examples: ["Lazard: CV issuance beyond tech", "KPMG: GPs turn to CVs"], keywords: [continuation vehicle, continuation fund, gp-led]}
+      Rates & macro: {definition: "Interest rates, inflation, public-market comparisons.", examples: ["BCG: rate tailwinds fade", "McKinsey: returns vs S&P 500"], keywords: [interest rate, rates, inflation, macro]}
+naming_convention:
+  pattern: "{yyyy}-{mm}_{PUBLISHER}_{ASSET}_{REGION}_{slug}"
+  rules:
+    - "yyyy-mm is the publication month; use the period end for data updates"
+    - "PUBLISHER is an upper-case short code from the publisher list (BAIN, MCK, OW, BCG, PWC, KPMG, LAZ, EY)"
+    - "ASSET and REGION are the codes in asset_codes and region_codes"
+    - "slug is the title in lower case, words joined by hyphens, at most 6 words"
+asset_codes: {Buyout: BO, "Growth & VC": VC, "Private credit": PCR, Infrastructure: INF, "Real estate": RE, Secondaries: SEC, Multi-asset: MULTI}
+region_codes: {Global: GLB, "North America": NAM, Europe: EUR, UK: UK, India: IND, "Asia-Pacific": APAC}
